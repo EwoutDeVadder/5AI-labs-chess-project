@@ -161,3 +161,31 @@ En Croissant's engine selection dialog expects an executable file. It does not a
 > **Note**: The GUI does not have an option to set the Python interpreter. The app will run `fiveaichess.bat` (Windows) or `fiveaichess.sh` (Linux) as provided. If you use a virtual environment, adapt the script to use the Python interpreter from your virtual environment (e.g. `.venv/bin/python`) instead of the system-wide Python interpreter (e.g. `python`). This ensures the dependencies installled in your environment can be imported.
 
 **Have fun building your chess AI!**
+
+**Brainstorming**
+
+- Approximate learning
+  - features: 
+    - average defence to attack ratio: amount of pieces under attack
+    - attack/defence bias: aggressivity of the agent
+    - average piece value
+    (- heuristic as feature)
+  - +rewards: winnen, piece nemen, queen alive, pieces value
+  - -rewards: verliezen, genomen piece, other queen alive, other pieces value
+
+- Neural network
+
+
+
+**Positional value**
+- average enemy piece board value
+- average piece board value
+- enemy material count/material count ratio 
+- 
+
+**Neural network**
+- trains features of an approximate q-learner -> not dependent on our stupid features by inferiour humans
+
+**Teacher tips**
+- minima-maxima good algorithm -> dont depend too hard on it.
+- creativity rewards

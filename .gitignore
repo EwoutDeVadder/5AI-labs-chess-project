@@ -197,3 +197,7 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+
+# stockvis
+en-croissant/stockfish/
