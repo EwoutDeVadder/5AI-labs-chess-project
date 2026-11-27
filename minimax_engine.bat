@@ -1,4 +1,4 @@
 @echo off
-REM Pas dit pad aan naar de map waarin de map 'fiveaichess' staat
-cd /d "C:\SCHOOL\Semester 5\AI\5AI-labs-chess-project"
-python -m fiveaichess.engines.minimax_engine
+rem Start de Minimax-engine met de Python uit de projectmap\.venv (voor En Croissant)
+cd /d "%~dp0"
+"%~dp0.venv\Scripts\python.exe" -m fiveaichess.engines.minimax_engine

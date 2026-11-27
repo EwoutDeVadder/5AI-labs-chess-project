@@ -1,59 +1,68 @@
 import chess
-from agent import Agent
+from chess import Board, Move
 
-PIECE_VALUES = {chess.PAWN: 1, chess.KNIGHT: 3, chess.BISHOP: 3,
-                chess.ROOK: 5, chess.QUEEN: 9, chess.KING: 0}
+from fiveaichess.agents.agent import Agent
+from fiveaichess.utilities.utility import Utility
+
+
+MATE_SCORE = 1000
+INF = 10**9
+
 
 class MinimaxAgent(Agent):
+    """Minimax met alpha-beta pruning op vaste diepte."""
 
     name = "Minimax"
     author = "Willie en Weervout"
 
-    def evaluate(board):
-        """Positief = goed voor wit, negatief = goed voor zwart."""
-        score = 0
-        for piece_type, value in PIECE_VALUES.items():
-            score += value * len(board.pieces(piece_type, chess.WHITE))
-            score -= value * len(board.pieces(piece_type, chess.BLACK))
-        return score
+    def __init__(self, utility: Utility, time_limit_move: float, depth: int = 3):
+        super().__init__(utility, time_limit_move)
+        self.depth = depth
 
-    def minimax(board, depth, alpha, beta):
+    def minimax(self, board: Board, depth: int, alpha: int, beta: int) -> int:
         if board.is_checkmate():
-            return -1000 if board.turn == chess.WHITE else 1000
-        if depth == 0 or board.is_game_over():
-            return evaluate(board)
+            # de speler aan zet staat mat; +depth zodat een snellere mat beter scoort
+            return -(MATE_SCORE + depth) if board.turn == chess.WHITE else MATE_SCORE + depth
+        if board.is_game_over():
+            return 0  # pat / remise
+        if depth == 0:
+            return self.utility.board_value(board)
+
         if board.turn == chess.WHITE:
-            best = -10**9
+            best = -INF
             for move in board.legal_moves:
                 board.push(move)
-                best = max(best, minimax(board, depth - 1, alpha, beta))
+                best = max(best, self.minimax(board, depth - 1, alpha, beta))
                 board.pop()
                 alpha = max(alpha, best)
                 if alpha >= beta:
                     break
             return best
         else:
-            best = 10**9
+            best = INF
             for move in board.legal_moves:
                 board.push(move)
-                best = min(best, minimax(board, depth - 1, alpha, beta))
+                best = min(best, self.minimax(board, depth - 1, alpha, beta))
                 board.pop()
                 beta = min(beta, best)
                 if alpha >= beta:
                     break
             return best
 
-    def best_move(board, depth=3):
-        best, best_score = None, None
+    def calculate_move(self, board: Board, constraints: dict[str, int] = {}) -> Move:
+        depth = constraints.get('depth', self.depth)
+        maximizing = board.turn == chess.WHITE
+        best_move, best_score = None, None
+        alpha, beta = -INF, INF
         for move in board.legal_moves:
             board.push(move)
-            score = minimax(board, depth - 1, -10*9, 10*9)
+            score = self.minimax(board, depth - 1, alpha, beta)
             board.pop()
-            better = (best_score is None or
-                    (score > best_score if board.turn == chess.WHITE else score < best_score))
-            if better:
-                best, best_score = move, score
-        return best
-
-    def calculate_move(self, board: Board, constraints: dict[str, int] = {}) -> Move:
-        
+            if best_score is None or (score > best_score if maximizing else score < best_score):
+                best_move, best_score = move, score
+            # het beste resultaat op wortelniveau ook als alpha/beta doorgeven
+            if maximizing:
+                alpha = max(alpha, best_score)
+            else:
+                beta = min(beta, best_score)
+        return best_move
