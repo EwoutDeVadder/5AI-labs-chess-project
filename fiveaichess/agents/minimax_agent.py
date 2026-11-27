@@ -20,17 +20,23 @@ class MinimaxAgent(Agent):
         self.depth = depth
 
     def minimax(self, board: Board, depth: int, alpha: int, beta: int) -> int:
-        if board.is_checkmate():
-            # de speler aan zet staat mat; +depth zodat een snellere mat beter scoort
-            return -(MATE_SCORE + depth) if board.turn == chess.WHITE else MATE_SCORE + depth
-        if board.is_game_over():
-            return 0  # pat / remise
-        if depth == 0:
+        moves = list(board.legal_moves)  # één keer genereren
+        if not moves:
+            if board.is_check():
+                # speler aan zet staat mat; depth erbij zodat snellere mat beter scoort
+                return -(MATE_SCORE + depth) if board.turn == chess.WHITE else MATE_SCORE + depth
+            return 0  # pat
+        if board.is_insufficient_material():
+            return 0
+        if depth <= 0:
             return self.utility.board_value(board)
+
+        # slagzetten eerst: veel effectievere alpha-beta-snoei
+        moves.sort(key=board.is_capture, reverse=True)
 
         if board.turn == chess.WHITE:
             best = -INF
-            for move in board.legal_moves:
+            for move in moves:
                 board.push(move)
                 best = max(best, self.minimax(board, depth - 1, alpha, beta))
                 board.pop()
@@ -40,7 +46,7 @@ class MinimaxAgent(Agent):
             return best
         else:
             best = INF
-            for move in board.legal_moves:
+            for move in moves:
                 board.push(move)
                 best = min(best, self.minimax(board, depth - 1, alpha, beta))
                 board.pop()
@@ -48,6 +54,26 @@ class MinimaxAgent(Agent):
                 if alpha >= beta:
                     break
             return best
+
+def calculate_move(self, board: Board, constraints: dict[str, int] | None = None) -> Move:
+    constraints = constraints or {}
+    depth = max(1, constraints.get('depth', self.depth))  # nooit 0 of negatief
+    maximizing = board.turn == chess.WHITE
+    moves = list(board.legal_moves)
+    moves.sort(key=board.is_capture, reverse=True)
+    best_move, best_score = moves[0], None  # fallback: er wordt altijd een zet teruggegeven
+    alpha, beta = -INF, INF
+    for move in moves:
+        board.push(move)
+        score = self.minimax(board, depth - 1, alpha, beta)
+        board.pop()
+        if best_score is None or (score > best_score if maximizing else score < best_score):
+            best_move, best_score = move, score
+        if maximizing:
+            alpha = max(alpha, best_score)
+        else:
+            beta = min(beta, best_score)
+    return best_move
 
     def calculate_move(self, board: Board, constraints: dict[str, int] = {}) -> Move:
         depth = constraints.get('depth', self.depth)

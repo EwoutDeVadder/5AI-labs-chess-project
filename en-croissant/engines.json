@@ -4,7 +4,7 @@
         "id": "2ae3e383-c2c1-4386-803a-7ee9cd997f2a",
         "name": "Stockfish 19",
         "version": "",
-        "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\stockfish\\stockfish\\stockfish-windows-x86-64-universal.exe",
+        "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\en-croissant\\stockfish\\stockfish-windows-x86-64-universal.exe",
         "image": null,
         "elo": 3190,
         "loaded": true,
@@ -30,9 +30,19 @@
     {
         "type": "local",
         "id": "ce291995-655b-4343-86b5-2358e432031c",
-        "name": "minmax",
+        "name": "minimax",
         "version": "",
         "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\minimax_engine.bat",
+        "image": "",
+        "loaded": true,
+        "settings": []
+    },
+    {
+        "type": "local",
+        "id": "b3e757cd-7b59-4bf7-8a2c-2b992a3188c4",
+        "name": "example",
+        "version": "",
+        "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\fiveaichess.bat",
         "image": "",
         "loaded": true,
         "settings": []
@@ -42,7 +52,7 @@
         "id": "6a6ef3ba-a825-4c80-b0a0-8bc4913d1494",
         "name": "Stockfish 19 low elo",
         "version": "",
-        "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\stockfish\\stockfish\\stockfish-windows-x86-64-universal.exe",
+        "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\en-croissant\\stockfish\\stockfish-windows-x86-64-universal.exe",
         "image": "",
         "elo": 1320,
         "loaded": true,
