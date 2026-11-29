@@ -55,38 +55,20 @@ class MinimaxAgent(Agent):
                     break
             return best
 
-def calculate_move(self, board: Board, constraints: dict[str, int] | None = None) -> Move:
-    constraints = constraints or {}
-    depth = max(1, constraints.get('depth', self.depth))  # nooit 0 of negatief
-    maximizing = board.turn == chess.WHITE
-    moves = list(board.legal_moves)
-    moves.sort(key=board.is_capture, reverse=True)
-    best_move, best_score = moves[0], None  # fallback: er wordt altijd een zet teruggegeven
-    alpha, beta = -INF, INF
-    for move in moves:
-        board.push(move)
-        score = self.minimax(board, depth - 1, alpha, beta)
-        board.pop()
-        if best_score is None or (score > best_score if maximizing else score < best_score):
-            best_move, best_score = move, score
-        if maximizing:
-            alpha = max(alpha, best_score)
-        else:
-            beta = min(beta, best_score)
-    return best_move
-
-    def calculate_move(self, board: Board, constraints: dict[str, int] = {}) -> Move:
-        depth = constraints.get('depth', self.depth)
+    def calculate_move(self, board: Board, constraints: dict[str, int] | None = None) -> Move:
+        constraints = constraints or {}
+        depth = max(1, constraints.get('depth', self.depth))  # nooit 0 of negatief
         maximizing = board.turn == chess.WHITE
-        best_move, best_score = None, None
+        moves = list(board.legal_moves)
+        moves.sort(key=board.is_capture, reverse=True)
+        best_move, best_score = moves[0], None  # fallback: er wordt altijd een zet teruggegeven
         alpha, beta = -INF, INF
-        for move in board.legal_moves:
+        for move in moves:
             board.push(move)
             score = self.minimax(board, depth - 1, alpha, beta)
             board.pop()
             if best_score is None or (score > best_score if maximizing else score < best_score):
                 best_move, best_score = move, score
-            # het beste resultaat op wortelniveau ook als alpha/beta doorgeven
             if maximizing:
                 alpha = max(alpha, best_score)
             else:
