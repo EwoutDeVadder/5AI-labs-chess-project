@@ -39,6 +39,16 @@
     },
     {
         "type": "local",
+        "id": "8b2e932d-38a6-45e1-91c9-f63f9e7a7349",
+        "name": "minimax v2",
+        "version": "",
+        "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\minimaxV2_engine.bat",
+        "image": "",
+        "loaded": true,
+        "settings": []
+    },
+    {
+        "type": "local",
         "id": "b3e757cd-7b59-4bf7-8a2c-2b992a3188c4",
         "name": "example",
         "version": "",
