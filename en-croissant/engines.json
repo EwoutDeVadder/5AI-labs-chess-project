@@ -32,7 +32,7 @@
         "id": "ce291995-655b-4343-86b5-2358e432031c",
         "name": "minimax",
         "version": "",
-        "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\minimax_engine.bat",
+        "path": "C:\\Users\\willi\\Desktop\\ArtificieleIntelligentie\\5AI-labs-chess-project\\minimax_engine.bat",
         "image": "",
         "loaded": true,
         "settings": []
@@ -42,9 +42,48 @@
         "id": "8b2e932d-38a6-45e1-91c9-f63f9e7a7349",
         "name": "minimax v2",
         "version": "",
-        "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\minimaxV2_engine.bat",
+        "path": "C:\\Users\\willi\\Desktop\\ArtificieleIntelligentie\\5AI-labs-chess-project\\minimaxV2_engine.bat",
         "image": "",
         "loaded": true,
+        "settings": []
+    },
+    {
+        "type": "local",
+        "id": "5707dbe2-3c62-4967-880e-e42037de51c0",
+        "name": "King Safety",
+        "version": "",
+        "path": "C:\\Users\\willi\\Desktop\\ArtificieleIntelligentie\\5AI-labs-chess-project\\kingsafety_engine.bat",
+        "image": "",
+        "loaded": true,
+        "go": {
+            "t": "Infinite"
+        },
+        "settings": []
+    },
+    {
+        "type": "local",
+        "id": "1a108bb6-9f97-419d-a41d-bdb010aef48e",
+        "name": "King Safety V2",
+        "version": "",
+        "path": "C:\\Users\\willi\\Desktop\\ArtificieleIntelligentie\\5AI-labs-chess-project\\kingsafetyV2_engine.bat",
+        "image": "",
+        "loaded": true,
+        "go": {
+            "t": "Infinite"
+        },
+        "settings": []
+    },
+    {
+        "type": "local",
+        "id": "8a903f9d-996c-4c70-af0b-807def42c8e1",
+        "name": "ApproximateQ",
+        "version": "",
+        "path": "C:\\Users\\willi\\Downloads\\ApproxQ-chessbot\\approxq_engine.bat",
+        "image": "",
+        "loaded": true,
+        "go": {
+            "t": "Infinite"
+        },
         "settings": []
     },
     {
@@ -52,7 +91,17 @@
         "id": "b3e757cd-7b59-4bf7-8a2c-2b992a3188c4",
         "name": "example",
         "version": "",
-        "path": "C:\\SCHOOL\\Semester 5\\AI\\5AI-labs-chess-project\\fiveaichess.bat",
+        "path": "C:\\Users\\willi\\Desktop\\ArtificieleIntelligentie\\5AI-labs-chess-project\\fiveaichess.bat",
+        "image": "",
+        "loaded": true,
+        "settings": []
+    },
+    {
+        "type": "local",
+        "id": "073dca81-e79f-4fed-8ceb-b647fa453a5d",
+        "name": "BrentEnStaf",
+        "version": "",
+        "path": "C:\\Users\\willi\\Desktop\\ArtificieleIntelligentie\\5AI-labs-chess-project\\brent.bat",
         "image": "",
         "loaded": true,
         "settings": []

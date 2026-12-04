@@ -8,6 +8,7 @@ De telmethode: in elk blad van de zoekboom kijken we, vanuit de speler die aan
 zet is, of er een stuk van de tegenstander hangt. Een stuk hangt als het vaker
 aangevallen dan verdedigd wordt. De speler aan zet mag één stuk slaan, dus we
 rekenen het waardevolste hangende stuk als verloren voor de tegenstander.
+- Opmerkingen van Claude over dit systeem
 
 Only counts for amounts, not the type of piece.
 Ex. A queen will count as safe when protected by 2 pieces, even though a pawn is attacking it.
@@ -51,7 +52,7 @@ class KingsafetyAgent(Agent):
     """Minimax with alpha-beta pruning on  a set depth."""
 
     name = "King Safety"
-    author = "Willie en Weervout"
+    author = "Ewout De Vadder, William Villey"
 
     def __init__(self, utility: Utility, time_limit_move: float, depth: int = 3,
                  use_hanging_check: bool = True):
