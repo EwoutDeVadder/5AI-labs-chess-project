@@ -1,4 +1,4 @@
-from fiveaichess.agents.minimax_agent import MinimaxAgent
+from fiveaichess.agents.minimax.minimax_agent import MinimaxAgent
 from fiveaichess.utilities.material_utility import MaterialUtility
 from fiveaichess.engines.uci_engine import UCIEngine
 

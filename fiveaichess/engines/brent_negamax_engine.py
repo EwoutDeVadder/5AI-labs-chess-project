@@ -1,4 +1,4 @@
-from fiveaichess.agents.brent_negamax_agent import NegamaxAgent
+from fiveaichess.agents.brent_staf.brent_negamax_agent import NegamaxAgent
 from fiveaichess.utilities.brent_pesto_utility import pestoUtility
 from fiveaichess.engines.uci_engine import UCIEngine
 

@@ -1,4 +1,4 @@
-from fiveaichess.agents.minimaxV2_agent import MinimaxAgent
+from fiveaichess.agents.minimax.minimaxV2_agent import MinimaxAgent
 from fiveaichess.utilities.positional_utility import PositionalUtility
 from fiveaichess.engines.uci_engine import UCIEngine
 

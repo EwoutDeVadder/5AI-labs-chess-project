@@ -189,3 +189,11 @@ En Croissant's engine selection dialog expects an executable file. It does not a
 **Teacher tips**
 - minima-maxima good algorithm -> dont depend too hard on it.
 - creativity rewards
+
+**Teacher tips 2**
+
+- Handcrafted heuristics later
+- Qlearner to solve depth problem
+- Look into deeplearning -> Might solve some problems
+  - Relaties onderling onder de pionnen
+- Voortbouwen op kingssafety

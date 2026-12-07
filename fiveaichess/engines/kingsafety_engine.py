@@ -1,4 +1,4 @@
-from fiveaichess.agents.kingsafety_agent import KingsafetyAgent
+from fiveaichess.agents.kingsafety.kingsafety_agent import KingsafetyAgent
 from fiveaichess.utilities.kingsafety_utility import KingSafetyUtility
 from fiveaichess.engines.uci_engine import UCIEngine
 
