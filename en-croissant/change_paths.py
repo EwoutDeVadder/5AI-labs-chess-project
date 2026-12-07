@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent   # ROOT/en-croissant
-ROOT = HERE.parent                       # ROOT (one level up)
+ROOT = HERE / "executables"                   # ROOT
 CFG = HERE / "engines.json"
 
 # engine "name" in engines.json -> path relative to ROOT
