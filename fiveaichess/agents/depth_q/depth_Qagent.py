@@ -1,21 +1,18 @@
 import random,util,math
 
-from fiveaichess.agents.agent import Agent
-
 class QAgent:
 
-    name = "Depth worth Q agent"
+    name = "Depth value Qagent"
 
     author: "Ewout De Vadder, William Villey"
 
-    def __init__(self, utility: Utility, time_limit_move: float ,actions=("CONTINUE", "EXIT"), alpha=0.1, gamma=0.95, epsilon=0.1):
+    def __init__(self, actions=("CONTINUE", "EXIT"), alpha=0.1, gamma=0.95, epsilon=0.1):
         self.q = util.Counter()     # (state, action) -> value, default 0
         self.actions = actions
         self.alpha, self.gamma, self.epsilon = alpha, gamma, epsilon
 
-        super().__init__(utility, time_limit_move)
 
-    def act(self, state):
+    def policy(self, state):
         if random.random() < self.epsilon:
             return random.choice(self.actions)
 
@@ -28,4 +25,3 @@ class QAgent:
 
         target = reward + self.gamma * best_next
         self.q[(state, action)] += self.alpha * (target - self.q[(state, action)])
-
