@@ -144,6 +144,7 @@ class KingsafetyAgent(Agent):
                 alpha = max(alpha, best_score)
             else:
                 beta = min(beta, best_score)
+        self.last_score = best_score  # score of the best move (from white's view), used by DepthQ
         return best_move
 
     def calculate_move(self, board, constraints=None):

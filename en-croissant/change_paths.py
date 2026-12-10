@@ -10,8 +10,9 @@ ENGINES = {
     "example": "fiveaichess.bat",
     "minimax": "minimax_engine.bat",
     "minimax v2": "minimaxV2_engine.bat",
-    "King Safety": "KingSafety.bat",
-    "King Safety V2": "KingSafetyV2.bat"
+    "King Safety": "kingsafety_engine.bat",
+    "King Safety V2": "kingsafetyV2_engine.bat",
+    "King Safety DepthQ": "depthq_engine.bat",
 }
 
 data = json.loads(CFG.read_text(encoding="utf-8"))
