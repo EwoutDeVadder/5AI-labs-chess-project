@@ -103,10 +103,44 @@ class ClassificationLearner:
 
             # Compute accuracy
             predicted = torch.argmax(outputs, dim=1)  # Get the predicted class
-            eval_accuracy += (predicted == targets).sum().item()  # Count correct predictions
+            
+            eval_accuracy += (torch.sigmoid(outputs) - targets).abs().sum().item()
+            #eval_accuracy += (predicted == targets).sum().item()  # Count correct predictions
 
         # avr loss and accuracy
         eval_loss = eval_loss / len(dataloader.dataset)
         eval_accuracy = eval_accuracy / len(dataloader.dataset)
 
         return (eval_loss, eval_accuracy) 
+
+        import torch
+
+class NeuralNetworkClassificationModel(torch.nn.Module):
+
+    def __init__(self):
+        super().__init__()
+
+        input_dim = 8*8*12
+
+        hidden_layer_1:int = 8*4*12 # 28 * 28 / 2 -> optionally / 3 etc.
+        hidden_layer_2:int = 8*12 # hidden_layer_1 / 2
+        
+        self.layer1 = torch.nn.Linear(input_dim, hidden_layer_1)
+        self.layer2 = torch.nn.Linear(hidden_layer_1, hidden_layer_2)
+        self.layer3 = torch.nn.Linear(hidden_layer_2, 1)
+
+    def forward(self, x: torch.Tensor):
+        # Flatten the input images
+        # (batch_size, channels, height, width) = x.shape - (batch_size, 1, 28, 28)
+        x = torch.flatten(x, start_dim=1)  # Flatten to (batch_size, 784)
+        x = torch.relu(self.layer1(x))  # (batch_size, hidden_layer_1)
+        x = torch.relu(self.layer2(x)) # (batch_size, hidden_layer_2)
+        x = self.layer3(x) # (batch_size, num_classes) end with linear function
+        return x
+
+def encode(board):
+    if board.turn == chess.BLACK:
+        board = board.mirror()
+    idx = [((p.piece_type - 1) + (0 if p.color else 6)) * 64 + sq
+           for sq, p in board.piece_map().items()]
+    return np.array(idx + [PAD] * (32 - len(idx)), dtype=np.int16)
