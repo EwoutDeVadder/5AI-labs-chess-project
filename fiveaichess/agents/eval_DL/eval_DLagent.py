@@ -6,6 +6,10 @@ from torch.nn import Module
 from torch.optim import Optimizer
 from torch.utils.data import Dataset, DataLoader
 
+import chess
+import numpy as np
+PAD = 12 * 64
+
 class ClassificationLearner:
 
     def __init__(self, model: Module, criterion: Module, optimizer: Optimizer):
@@ -112,8 +116,6 @@ class ClassificationLearner:
         eval_accuracy = eval_accuracy / len(dataloader.dataset)
 
         return (eval_loss, eval_accuracy) 
-
-        import torch
 
 class NeuralNetworkClassificationModel(torch.nn.Module):
 

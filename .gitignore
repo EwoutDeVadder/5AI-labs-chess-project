@@ -201,3 +201,6 @@ cython_debug/
 
 # stockvis
 en-croissant/stockfish/
+
+#data is te groot
+data/DL_trainingdata
