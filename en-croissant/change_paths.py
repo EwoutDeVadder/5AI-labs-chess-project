@@ -13,6 +13,7 @@ ENGINES = {
     "King Safety": "kingsafety_engine.bat",
     "King Safety V2": "kingsafetyV2_engine.bat",
     "King Safety DepthQ": "depthq_engine.bat",
+    "King Safety DepthQ V2": "kingsafetyV3_engine.bat"
 }
 
 data = json.loads(CFG.read_text(encoding="utf-8"))
