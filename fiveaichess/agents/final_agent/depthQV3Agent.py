@@ -22,6 +22,7 @@ from fiveaichess.agents.kingsafety.kingsafetyV2_agent import KingsafetyAgent, Se
 from fiveaichess.agents.eval_DL.eval_DLagent import NeuralNetworkClassificationModel, encode
 from fiveaichess.agents.depth_q.Willem_depth_Qagent import QAgent
 from fiveaichess.utilities.utility import Utility
+from fiveaichess.agents.final_agent.depthQV3_endgame_Agent import mop_up_value
 
 PAD = 12 * 64
 MAX_DEPTH = 4         # the Q-learner decides after depth 1..MAX_DEPTH-1
@@ -30,8 +31,7 @@ LOGIT_TO_CP = 400 / math.log(10)
 
 _HERE = Path(__file__).resolve().parent
 PROJECT_ROOT = _HERE.parents[2]   # depth_q -> agents -> fiveaichess -> project
-CHECKPOINT_PATH = (PROJECT_ROOT / "data" / "DL_trainingdata" / "10M_set"
-                   / "checkpoints" / "NeuralNetworkClassificationModel_leader")
+CHECKPOINT_PATH = (PROJECT_ROOT / "data" / "DL_trainingdata" / "10M_set" / "checkpoints" / "NeuralNetworkClassificationModel_leader")
 # A Q-table trained with this evaluation is preferred; otherwise fall back to the old one.
 Q_TABLE_PATH_V3 = _HERE / "depth_q_table_v3.json"
 Q_TABLE_PATH = Q_TABLE_PATH_V3 if Q_TABLE_PATH_V3.exists() else _HERE / "depth_q_table.json"
@@ -104,8 +104,17 @@ class DepthQV3Agent(KingsafetyAgent):
                 q_agent.load(q_table_path)
         self.q_agent = q_agent
 
+    # For endame purposes
+    def minimax(self, board: Board, depth: int, alpha: int, beta: int) -> int:
+        if board.is_repetition(2):
+            return 0              # repeating a position = draw: a winning side will avoid it
+        return super().minimax(board, depth, alpha, beta)
+
     def leaf_value(self, board: Board) -> int:
         """Neural-network score (white's view), corrected for hanging pieces."""
+        value = mop_up_value(board)          # won endgame without pawns
+        if value is not None:
+            return value
         value = self.evaluator.score_white(board)
         if self.use_hanging_check:
             gain = hanging_piece_value(board)
