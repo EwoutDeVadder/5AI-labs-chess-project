@@ -31,7 +31,7 @@ class MinimaxAgent(Agent):
         if depth <= 0:
             return self.utility.board_value(board)
 
-        # slagzetten eerst: veel effectievere alpha-beta-snoei
+        # slagzetten eerst: veel effectievere alpha-beta-pruning 
         moves.sort(key=board.is_capture, reverse=True)
 
         if board.turn == chess.WHITE:
