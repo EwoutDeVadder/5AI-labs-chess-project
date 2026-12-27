@@ -25,7 +25,7 @@ from fiveaichess.utilities.utility import Utility
 from fiveaichess.agents.final_agent.depthQV3_endgame_Agent import mop_up_value
 
 PAD = 12 * 64
-MAX_DEPTH = 4         # the Q-learner decides after depth 1..MAX_DEPTH-1
+MAX_DEPTH = 10        # the Q-learner decides after depth 1..MAX_DEPTH-1
 NN_CLAMP = 3000       # network scores can never look like a mate score
 LOGIT_TO_CP = 400
 

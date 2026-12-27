@@ -1,3 +1,3 @@
 @echo off
 cd /d "%~dp0..\.."
-".venv\Scripts\python.exe" -u -m fiveaichess.engines.depthQ_engine
+python.exe -u -m fiveaichess.engines.depthQ_engine
