@@ -1,3 +1,3 @@
 @echo off
 cd /d "%~dp0..\.."
-python.exe -u -m fiveaichess.engines.kingsafetyV3_engine
+".venv\Scripts\python.exe" -u -m fiveaichess.engines.kingsafetyV3_engine
