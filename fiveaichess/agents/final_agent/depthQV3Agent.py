@@ -34,7 +34,7 @@ PROJECT_ROOT = _HERE.parents[2]   # depth_q -> agents -> fiveaichess -> project
 CHECKPOINT_PATH = (PROJECT_ROOT / "data" / "DL_trainingdata" / "10M_set" / "checkpoints" / "NeuralNetworkClassificationModel_leader")
 # A Q-table trained with this evaluation is preferred; otherwise fall back to the old one.
 Q_TABLE_PATH_V3 = _HERE / "depth_q_table_v3.json"
-Q_TABLE_PATH = Q_TABLE_PATH_V3 if Q_TABLE_PATH_V3.exists() else _HERE / "depth_q_table.json"
+Q_TABLE_PATH = Q_TABLE_PATH_V3 if Q_TABLE_PATH_V3.exists() else _HERE.parent / "depth_q" / "depth_q_table.json"
 
 
 class NeuralEvaluator:
