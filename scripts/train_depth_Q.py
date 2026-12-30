@@ -33,7 +33,7 @@ from pathlib import Path
 
 import chess
 
-from fiveaichess.agents.depth_q.Willem_depth_Qagent import QAgent
+from fiveaichess.agents.depth_q.depth_Qagent import QAgent
 from fiveaichess.agents.depth_q.depthQ_agent import MAX_DEPTH, Q_TABLE_PATH, depth_state, compare_score
 from fiveaichess.agents.kingsafety.kingsafetyV2_agent import INF, KingsafetyAgent
 from fiveaichess.utilities.kingsafety_utility import KingSafetyUtility

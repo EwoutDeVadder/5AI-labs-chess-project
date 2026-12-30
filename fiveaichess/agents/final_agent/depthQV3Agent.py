@@ -14,7 +14,7 @@ from pathlib import Path
 from chess import Board, Move
 
 from fiveaichess.agents.kingsafety.kingsafetyV2_agent import SearchTimeout
-from fiveaichess.agents.depth_q.Willem_depth_Qagent import QAgent
+from fiveaichess.agents.depth_q.depth_Qagent import QAgent
 from fiveaichess.agents.final_agent.kingsafety_nn_agent import KingSafetyNNAgent, CHECKPOINT_PATH
 from fiveaichess.utilities.utility import Utility
 

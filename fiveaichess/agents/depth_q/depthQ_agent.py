@@ -5,7 +5,7 @@ import time
 from chess import Board, Move
 
 from fiveaichess.agents.kingsafety.kingsafetyV2_agent import KingsafetyAgent, SearchTimeout
-from fiveaichess.agents.depth_q.Willem_depth_Qagent import QAgent
+from fiveaichess.agents.depth_q.depth_Qagent import QAgent
 from fiveaichess.utilities.utility import Utility
 
 MAX_DEPTH = 4 # the Q-learner decides after depth 1..MAX_DEPTH-1
