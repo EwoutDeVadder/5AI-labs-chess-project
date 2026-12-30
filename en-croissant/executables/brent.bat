@@ -1,1 +1,0 @@
-python.exe -u -m fiveaichess.engines.brent_negamax_engine
