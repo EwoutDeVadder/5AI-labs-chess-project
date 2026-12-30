@@ -1,0 +1,600 @@
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. h4 g5 2. Rh2 f6 3. Nc3 Nc6 4. Nf3 g4 5. Ng1 d5 6. d4 f5 7. Bf4 Nf6 8. Nb5 Kd7 9. Bxc7 Qe8 10. e3 a6 11. Be5 Nxe5 12. dxe5 axb5 13. Bxb5+ Kc7 14. Bxe8 Nxe8 15. Qxd5 Kb8 16. O-O-O Nc7 17. Qb3 Bg7 18. f4 Ra5 19. Qb6 Rxa2 20. Ne2 Ra1+ 21. Kd2 Nd5 22. Qc5 Rxd1+ 23. Kxd1 e6 24. Kc1 Bf8 25. Qd4 Bb4 26. c4 Ne7 27. Qb6 Nc6 28. Kb1 Ba5 29. Qc5 Bc7 30. Nd4 Bd7 31. Rh1 Re8 32. Qa3 Nxd4 33. exd4 Bc6 34. Rg1 Be4+ 35. Ka2 Rd8 36. Qc5 b6 37. Qe7 Rxd4 38. Qxe6 Rd8 39. g3 Kb7 40. Qe7 Ra8+ 41. Kb3 Ra5 42. Qxh7 Ra7 43. Qd7 Ra5 44. e6 Bc6 45. Qf7 Ba4+ 46. Kc3 Rc5 47. e7 Be5+ 48. fxe5 Rxe5 49. e8=Q+ Re7 50. Qfxe7+ Bd7 51. Q7xd7+ Ka6 52. Qa8# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. h4 g5 2. Rh2 f6 3. Nc3 Nc6 4. Nf3 g4 5. Ng1 d5 6. d4 f5 7. Bf4 Nf6 8. Nb5 Kd7 9. Bxc7 Qe8 10. Kd2 a6 11. Nf3 axb5 12. Be5 gxf3 13. exf3 Bh6+ 14. Ke2 Qh5 15. Ke1 Nxe5 16. dxe5 Bf4 17. Bxb5+ Ke6 18. Rh1 Bxe5 19. Qc1 Rg8 20. Kf1 Kf7 21. Qe3 Bxb2 22. Re1 e5 23. Qb3 Bd4 24. Kg1 Kg7 25. Bd3 Qg6 26. g3 Qxg3+ 27. Kf1 Qxf2# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. d4 e5 2. Nd2 b5 3. dxe5 Nc6 4. e4 Qg5 5. Ngf3 Qf4 6. g3 Qh6 7. Bxb5 Bc5 8. Nc4 Bb4+ 9. c3 Bxc3+ 10. bxc3 Qg6 11. Bxc6 Qxc6 12. Qd3 Ne7 13. Bg5 Ng6 14. O-O Bb7 15. Rfe1 O-O 16. Rad1 Qe6 17. Rb1 Bc6 18. Qf1 Qg4 19. Qd3 Qh3 20. Nd4 Rfe8 21. Qf1 Qxf1+ 22. Kxf1 Nxe5 23. Nxe5 Rxe5 24. Nxc6 dxc6 25. Bf4 Ra5 26. Rb7 g5 27. Bxc7 Rxa2 28. Bd6 Rc2 29. Bc5 a5 30. Rc7 Rxc3 31. Rxc6 Rc2 32. Rc7 Rb8 33. Kg2 g4 34. e5 Rbb2 35. Bd4 Rxc7 36. Bxb2 Rc2 37. Bd4 a4 38. Ra1 Rc4 39. Be3 Re4 40. Bf4 Kf8 41. h3 gxh3+ 42. Kf3 Rd4 43. Rh1 f6 44. Rxh3 fxe5 45. Bxe5 Rd7 46. Ke4 a3 47. Rh1 a2 48. g4 Rd2 49. Ke3 Rd5 50. Bf4 Rd8 51. g5 Re8+ 52. Kd4 Rd8+ 53. Ke3 Re8+ 54. Kd4 Rd8+ 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. d4 e5 2. Nd2 b5 3. dxe5 Nc6 4. e4 Qg5 5. Ngf3 Qf4 6. g3 Qh6 7. Bxb5 Bc5 8. Nc4 Bb4+ 9. c3 Bxc3+ 10. bxc3 Qg6 11. Bxc6 Qxc6 12. Qd3 Ne7 13. Bg5 Ng6 14. O-O Bb7 15. Rfe1 O-O 16. Rad1 Qe6 17. Rb1 Bc6 18. Qf1 Qg4 19. Qd3 Qh3 20. Nd4 Rfe8 21. Qf1 Qxf1+ 22. Kxf1 Nxe5 23. Nxe5 Rxe5 24. Nxc6 dxc6 25. Bf4 Ra5 26. Rb7 g5 27. Bxc7 Rxa2 28. Bd6 Rc2 29. Bc5 a5 30. Rc7 Rxc3 31. Rxc6 Rc2 32. Rc7 Rb8 33. Kg2 g4 34. e5 Rbb2 35. Bd4 Rxc7 36. Bxb2 Rc2 37. Bd4 a4 38. Ra1 Rc4 39. Be3 Re4 40. Bf4 Kf8 41. h3 gxh3+ 42. Kf3 Rd4 43. Rh1 Rd8 44. Rxh3 Kg7 45. Rh6 a3 46. Ra6 Rd3+ 47. Ke4 Rc3 48. Bh6+ Kg8 49. Ra8+ Rc8 50. Rxc8# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "5"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. c3 e5 2. d3 d6 3. Nf3 Nc6 4. Qb3 Nf6 5. Nbd2 d5 6. d4 Qd6 7. dxe5 Nxe5 8. Nxe5 Qxe5 9. Qb5+ c6 10. Qa5 Ng4 11. Nf3 Qe7 12. Bg5 f6 13. Bf4 Kf7 14. e3 g5 15. Qc7 gxf4 16. Qxf4 Bh6 17. Qd4 Bf5 18. Bd3 Bxd3 19. Qxg4 Bg6 20. Qd4 Kg8 21. c4 Qb4+ 22. Nd2 Qd6 23. c5 Qe5 24. Nf3 Qe6 25. O-O Re8 26. Rfe1 Rd8 27. Qh4 Bg7 28. Nd4 Qe5 29. f4 Qe4 30. Rad1 h6 31. Re2 b6 32. cxb6 axb6 33. Nxc6 Ra8 34. a3 Re8 35. Qg4 Re6 36. Nd4 f5 37. Qf3 Bxd4 38. Qxe4 fxe4 39. Rxd4 Rd6 40. Red2 Kf7 41. Rxd5 Rxd5 42. Rxd5 Ke6 43. Re5+ Kd6 44. Kf2 Rd8 45. Rb5 Kc6 46. Rb4 Rd2+ 47. Kg3 Kc5 48. Rb3 b5 49. Rb4 Bf5 50. Rb3 Bg6 51. Rb4 Bf5 52. Rb3 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "6"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. c3 e5 2. d3 d6 3. Nf3 Nc6 4. Qb3 Nf6 5. Nbd2 d5 6. d4 Qd6 7. dxe5 Nxe5 8. Nxe5 Qxe5 9. Qb5+ c6 10. Qa5 Ng4 11. Nf3 Qe7 12. Bg5 f6 13. Bf4 Kf7 14. e3 g5 15. Qc7 gxf4 16. Qxf4 Bh6 17. Qd4 Bf5 18. h3 Ne5 19. Nxe5+ fxe5 20. Qa4 Qc5 21. Qh4 Qd6 22. Qh5+ Qg6 23. Qh4 Bg7 24. Qb4 Rhb8 25. c4 Bf8 26. Qa5 Rd8 27. Qc7+ Be7 28. Qxe5 Qf6 29. Qxf6+ Bxf6 30. O-O-O Ke6 31. Be2 Rg8 32. g4 Be4 33. Rhe1 Rge8 34. a3 Rad8 35. Bf1 Ke5 36. f4+ Ke6 37. g5 Bg7 38. Be2 dxc4 39. Bxc4+ Kf5 40. Rxd8 Rxd8 41. Bf7 Bd5 42. Bxd5 cxd5 43. Kc2 Ke4 44. Re2 Rf8 45. Re1 Rf5 46. Kb3 Rf8 47. Kc2 Rf5 48. Kb3 Rf8 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "7"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. f3 d5 2. f4 Bh3 3. Nxh3 Nf6 4. Nc3 d4 5. Nb5 a6 6. Na3 Nc6 7. Ng5 h6 8. Nf3 Qd5 9. d3 Qa5+ 10. Bd2 Qf5 11. Nc4 Nd5 12. g3 O-O-O 13. e4 dxe3 14. Bxe3 Nxe3 15. Nxe3 Qa5+ 16. Qd2 e5 17. Qxa5 Nxa5 18. Bh3+ Kb8 19. Nxe5 f6 20. Nd7+ Ka7 21. Nd5 c6 22. Ne3 Bd6 23. d4 b5 24. Be6 Rhe8 25. f5 Rxd7 26. Bxd7 Rxe3+ 27. Kf2 Re7 28. Be6 Nc4 29. b3 Nb6 30. Ke3 Kb8 31. Ke4 Kc7 32. Rhe1 Bb4 33. Red1 Kd6 34. Kd3 Nd5 35. h3 Re8 36. Rh1 Re7 37. Rhd1 Re8 38. Rh1 Re7 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "8"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. f3 d5 2. f4 Bh3 3. Nxh3 Nf6 4. Nc3 d4 5. Nb5 a6 6. Na3 Nc6 7. Ng5 h6 8. Nf3 Qd5 9. d3 Qa5+ 10. Bd2 Qf5 11. Nc4 Nd5 12. g3 O-O-O 13. e4 dxe3 14. Bxe3 Nxe3 15. Nxe3 Qa5+ 16. Qd2 e5 17. Qxa5 Nxa5 18. Bh3+ Kb8 19. Nxe5 f6 20. Nd7+ Ka7 21. Nd5 c6 22. Ne3 Bd6 23. d4 b5 24. Be6 Rhe8 25. f5 Rxd7 26. Bxd7 Rxe3+ 27. Kf2 Re7 28. Be6 Nc4 29. b3 Nb6 30. Ke3 Kb8 31. Ke4 Kc7 32. Rhe1 Bb4 33. Red1 Kd6 34. Kd3 Nd5 35. h3 Re8 36. Rh1 Re7 37. Rhd1 Re8 38. Rh1 Re7 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "9"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. h3 Na6 2. d3 d5 3. Nf3 Nf6 4. Nc3 Nc5 5. Ne5 Be6 6. Bf4 Qd6 7. d4 Nfd7 8. Nxd7 Qxf4 9. Nxc5 Rb8 10. e3 Qd6 11. Bd3 Qc6 12. Bb5 Bd7 13. Bxc6 Bxc6 14. Qg4 b6 15. Na6 Bd7 16. Nxc7+ Kd8 17. Qf4 Rc8 18. N7xd5 Ke8 19. Nc7+ Kd8 20. N7d5 Ke8 21. Nc7+ Kd8 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "10"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. h3 Na6 2. d3 d5 3. Nf3 Nf6 4. Nc3 Nc5 5. Ne5 Be6 6. Bf4 Qd6 7. d4 Nfd7 8. Nxd7 Qxf4 9. Nxc5 Rb8 10. e3 Qd6 11. Bd3 Qc6 12. Bb5 Bd7 13. Bxc6 Bxc6 14. Qg4 b6 15. Na6 Bd7 16. Nxc7+ Kd8 17. Qf4 Rc8 18. N7xd5 Ke8 19. Nc7+ Kd8 20. N7d5 Ke8 21. Nc7+ Kd8 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "11"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. a4 h6 2. f3 Na6 3. Nc3 Nf6 4. e4 Nc5 5. e5 Nh5 6. d4 Ne6 7. Nd5 c6 8. Ne3 Nhf4 9. Ne2 Qa5+ 10. Qd2 Qa6 11. Nxf4 Qb6 12. Nxe6 dxe6 13. Bc4 Bd7 14. O-O O-O-O 15. f4 Kb8 16. f5 c5 17. fxe6 fxe6 18. dxc5 Qxc5 19. Bxe6 Qc8 20. Bd5 Qc5 21. Qc3 Qxc3 22. bxc3 e6 23. Bc4 Kc7 24. Kf2 Bc5 25. Kf3 Kc6 26. Bb5+ Kc7 27. Ke4 Bc6+ 28. Bxc6 Kxc6 29. Nc4 Rhe8 30. Bf4 Bb6 31. Nxb6 axb6 32. c4 Kc5 33. Be3+ Kxc4 34. Rf7 b5 35. Rxg7 bxa4 36. Rc7+ Kb5 37. Rb1+ Ka6 38. Rcxb7 Ra8 39. R1b6+ Ka5 40. Bd2# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "12"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. a4 h6 2. f3 Na6 3. Nc3 Nf6 4. e4 Nc5 5. e5 Nh5 6. d4 Ne6 7. Nd5 c6 8. Ne3 Nhf4 9. Ne2 Qa5+ 10. Qd2 Qa6 11. Nxf4 Qb6 12. Nxe6 dxe6 13. Bc4 Bd7 14. O-O O-O-O 15. f4 Kb8 16. f5 c5 17. fxe6 fxe6 18. dxc5 Qxc5 19. Bxe6 Qc8 20. Bd5 Qc5 21. Qc3 Qxc3 22. bxc3 e6 23. Bc4 Kc7 24. Kf2 Bc5 25. Kf3 Kc6 26. Bb5+ Kc7 27. Ke4 Bc6+ 28. Bxc6 Kxc6 29. Nc4 Rhe8 30. Bf4 Bb6 31. Nxb6 axb6 32. c4 Kc5 33. Be3+ Kxc4 34. Rf7 b5 35. Rxg7 bxa4 36. Rc7+ Kb5 37. Rb1+ Ka6 38. Rcxb7 Ra8 39. R1b6+ Ka5 40. Bd2# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "13"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. Nc3 b6 2. h4 e5 3. d4 Nc6 4. dxe5 Qe7 5. Nf3 Nxe5 6. Nxe5 Qxe5 7. e4 Bd6 8. Bb5 Nf6 9. Qd3 Bb7 10. f3 Qg3+ 11. Kf1 O-O 12. Be3 Rfe8 13. Bf2 Qg6 14. Re1 Re6 15. Rh3 Rae8 16. Ba6 Bxa6 17. Qxa6 Ra8 18. Qc4 Rae8 19. Qd4 Rd8 20. Nd5 Nxd5 21. Qxd5 Be5 22. Qc4 d5 23. exd5 b5 24. Qxb5 Ree8 25. f4 a6 26. Qc6 Qxc6 27. dxc6 Bxf4 28. Bg3 Rxe1+ 29. Kxe1 Bxg3+ 30. Rxg3 Rb8 31. Re3 Kf8 32. Rb3 Rxb3 33. axb3 Ke7 34. Kf2 Kd6 35. Ke3 Kxc6 36. Ke4 Kc5 37. h5 h6 38. Ke5 a5 39. Ke4 Kd6 40. Kd4 f5 41. Kc4 Kc6 42. g3 Kd6 43. Kb5 Ke5 44. Kxa5 Ke4 45. Kb5 Kd5 46. b4 c6+ 47. Kb6 Ke4 48. Kxc6 Ke3 49. Kd5 Kf3 50. b5 Kxg3 51. b6 Kg4 52. b7 Kxh5 53. b8=Q Kg5 54. Qe5 g6 55. Kd4 h5 56. Kd5 h4 57. Qe7+ Kg4 58. Qf6 g5 59. Qe5 f4 60. Qe4 h3 61. Qe6+ Kg3 62. Qf6 g4 63. Qc3+ f3 64. Qe5+ Kf2 65. Qe6 h2 66. Qb6+ Kg2 67. Qe6 g3 68. Qf6 h1=Q 69. Qe6 Qd1+ 70. Ke5 Qxc2 71. Qb6 f2 72. Qb7+ Kh3 73. Qd7+ Kh2 74. Qb5 g2 75. Qd5 g1=Q 76. Qe4 Qxb2+ 77. Qd4 Qg7+ 78. Kd5 Qgxd4+ 79. Ke6 f1=Q 80. Ke7 Qbe2# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "14"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. Nc3 b6 2. h4 e5 3. d4 Nc6 4. dxe5 Qe7 5. Nf3 Nxe5 6. Nxe5 Qxe5 7. e4 Bd6 8. Bb5 Nf6 9. Qd3 Bb7 10. f3 Qg3+ 11. Kf1 O-O 12. Be3 Rfe8 13. Bf2 Qg6 14. Re1 Re6 15. Rh3 Rae8 16. Ba6 Bxa6 17. Qxa6 Ra8 18. Qc4 Rae8 19. Qd4 Rd8 20. Nd5 Nxd5 21. Qxd5 Be5 22. Qc4 d5 23. exd5 b5 24. Qxb5 Ree8 25. f4 a6 26. Qc6 Qxc6 27. dxc6 Bxf4 28. Bg3 Rxe1+ 29. Kxe1 Bxg3+ 30. Rxg3 Rb8 31. Re3 Kf8 32. Rb3 Rxb3 33. axb3 Ke7 34. Kf2 Kd6 35. Ke3 Kxc6 36. Ke4 Kc5 37. h5 h6 38. Ke5 a5 39. Ke4 Kd6 40. Kd4 f5 41. Kc4 Kc6 42. g3 Kd6 43. Kb5 Ke5 44. Kc6 Ke4 45. Kxc7 f4 46. gxf4 Kxf4 47. Kb6 Kg5 48. Kxa5 Kxh5 49. Kb6 Kg6 50. Kc5 Kf5 51. Kd5 Kf4 52. b4 Kf5 53. b5 Kf4 54. b6 Kf5 55. b7 Kf4 56. b8=Q+ Ke3 57. Qg3+ Kd2 58. Qc3+ Kd1 59. Ke4 g5 60. Ke3 Kc1 61. Kd3 g4 62. Qa3 Kb1 63. Qc3 g3 64. Qg7 Kc1 65. b4 Kb1 66. b5 Ka2 67. b6 g2 68. Qxg2 Ka3 69. b7 Kb4 70. Kd4 Kb5 71. b8=Q+ Ka6 72. Qga8# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "15"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. Na3 a6 2. h4 b6 3. Nf3 Nc6 4. Nc4 Nf6 5. d4 d5 6. Nce5 Bb7 7. Bg5 Ne4 8. e3 Qd6 9. Bd3 Qb4+ 10. Kf1 Nxe5 11. Nxe5 Nxg5 12. hxg5 Qxb2 13. Rxh7 Rxh7 14. Bxh7 c5 15. Kg1 e6 16. Rb1 Qxa2 17. Rxb6 Rb8 18. Qh5 Qa1+ 19. Kh2 g6 20. Qg4 Be7 21. Kg3 Qh1 22. Qh4 Qxh4+ 23. Kxh4 Bd8 24. Rd6 Bc7 25. dxc5 Bxd6 26. cxd6 Bc8 27. Kg4 Rb6 28. Kf4 Rxd6 29. Bg8 Rd7 30. Nxd7 Bxd7 31. Ke5 Kf8 32. Kd6 Ba4 33. c4 dxc4 34. Bxf7 Kxf7 35. Kc5 c3 36. Kd4 c2 37. Ke5 c1=Q 38. Kf4 Qc2 39. Kg3 Qe2 40. Kh3 Qxf2 41. e4 Qf4 42. g3 Qxg5 43. g4 Kf6 44. Kg3 Qe3+ 45. Kh2 Qxe4 46. Kg3 Bd1 47. g5+ Ke5 48. Kf2 Bb3 49. Kg3 Qf4+ 50. Kh3 Qxg5 51. Kh2 Kd5 52. Kh3 e5 53. Kh2 Qf4+ 54. Kh3 Qg5 55. Kh2 Qf4+ 56. Kh3 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "16"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. Na3 a6 2. h4 b6 3. Nf3 Nc6 4. Nc4 Nf6 5. d4 d5 6. Nce5 Bb7 7. Bg5 Ne4 8. e3 Qd6 9. a3 Nxe5 10. Nxe5 f6 11. Qh5+ g6 12. Nxg6 hxg6 13. Qxh8 fxg5 14. hxg5 Nxg5 15. Qe5 Qxe5 16. dxe5 Kf7 17. f4 Ne4 18. Bd3 Ke6 19. Rh7 Re8 20. Ke2 Kf5 21. Kf3 Ke6 22. g4 Nd2+ 23. Kf2 Nc4 24. Bxg6 Kd7 25. Bxe8+ Kxe8 26. b3 Nd2 27. Ke2 Ne4 28. f5 Kd7 29. Rf7 Bh6 30. Rh7 Bg5 31. Rg7 Kc6 32. b4 b5 33. Rf7 Bh4 34. Rg7 Bg5 35. Rf7 Bh4 36. Rg7 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "17"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. a4 f6 2. e4 d5 3. Qh5+ g6 4. Qxd5 Qxd5 5. exd5 Bf5 6. d3 e5 7. Nf3 Ne7 8. Nc3 Kf7 9. Ke2 Bg7 10. d4 Nd7 11. Kd2 e4 12. Nh4 Bh6+ 13. Ke2 Bg5 14. Nxf5 gxf5 15. Bxg5 fxg5 16. Ke3 Nf6 17. Bc4 Rhd8 18. d6+ Kf8 19. dxe7+ Kxe7 20. f3 f4+ 21. Kf2 Rxd4 22. Bb3 Rd2+ 23. Kg1 e3 24. Ne4 Nxe4 25. fxe4 Kd6 26. h4 g4 27. a5 Rd4 28. Ra4 Rd1+ 29. Kh2 g3+ 30. Kh3 Rxh1+ 31. Kg4 e2 32. Rd4+ Ke7 33. Rd7+ Kxd7 34. Ba4+ Kd8 35. a6 b5 36. Bxb5 e1=Q 37. Bc6 Rb8 38. Bb7 Qd2 39. e5 Qb4 40. Bf3 Rb6 41. Bb7 Rg6+ 42. Kf3 Qd2 43. Ke4 Rxh4 44. c4 Rg5 45. c5 Qxb2 46. e6 Qe2+ 47. Kd4 Qxe6 48. Kc3 Rxc5+ 49. Kb2 Ra5 50. Kc1 Ra1+ 51. Kb2 Qf6+ 52. Kc2 Qd4 53. Bf3 Rh6 54. Ba8 Rb6 55. Bb7 Rb2# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "18"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. a4 f6 2. e4 d5 3. Qh5+ g6 4. Qxd5 Qxd5 5. exd5 Bf5 6. d3 e5 7. Nf3 Ne7 8. Nc3 Kf7 9. Ke2 Bg7 10. d4 Nd7 11. Kd2 e4 12. Nh4 Bh6+ 13. Ke2 Bg5 14. Nxf5 gxf5 15. Bxg5 fxg5 16. Ke3 Nf6 17. Bc4 Rhd8 18. d6+ Kf8 19. dxe7+ Kxe7 20. f3 f4+ 21. Kf2 Rxd4 22. Bb3 Rd2+ 23. Kg1 e3 24. Ne4 Nxe4 25. fxe4 Kd6 26. h4 g4 27. a5 Rd4 28. a6 bxa6 29. Rxa6+ Kc5 30. Ra5+ Kd6 31. e5+ Kc6 32. Ra1 Re4 33. Ra6+ Kc5 34. Ra5+ Kb6 35. Ra4 Rxa4 36. Bxa4 Kc5 37. Bb3 Kd4 38. e6 Re8 39. Kf1 Ke5 40. Ke2 a6 41. Ra1 Ra8 42. h5 Ke4 43. Ra4+ Ke5 44. h6 Ra7 45. Kd3 Kf5 46. Re4 Kg5 47. e7 Ra8 48. Re5+ Kxh6 49. Re6+ Kg5 50. Re5+ Kf6 51. e8=Q Rxe8 52. Rxe8 Kf5 53. Bd5 h6 54. Re7 f3 55. Kxe3 c6 56. Bxc6 Kf6 57. Ra7 Ke6 58. gxf3 g3 59. Bd7+ Kd6 60. Bh3 Ke5 61. Rxa6 Kd5 62. Rxh6 Kc5 63. Rg6 Kd5 64. f4 Kc5 65. Bg2 Kc4 66. Rg5 Kb4 67. Kd4 Ka4 68. Rxg3 Kb5 69. Rb3+ Ka6 70. Rb7 Ka5 71. f5 Ka6 72. Kc5 Ka5 73. Ra7# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "19"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. f4 d5 2. e3 Nf6 3. Nf3 Nc6 4. Nc3 d4 5. exd4 Nxd4 6. Bd3 Ne6 7. f5 Nf4 8. Bb5+ c6 9. Bd3 Nxd3+ 10. cxd3 Qxd3 11. Qe2 Bxf5 12. Qxd3 Bxd3 13. Ne5 Rd8 14. Kf2 Be4 15. Re1 Bg6 16. Ke3 Nd5+ 17. Nxd5 cxd5 18. d4 e6 19. Nxg6 hxg6 20. h3 Ke7 21. Rf1 Rd7 22. Bd2 Kd6 23. Bb4+ Kc6 24. Rfc1+ Kb5 25. Bxf8 Rxf8 26. Rc5+ Kb6 27. Kf4 Rc7 28. Rac1 Rxc5 29. Rxc5 Rd8 30. a4 Re8 31. a5+ Ka6 32. Rc7 Rf8 33. Ke5 g5 34. Re7 Kxa5 35. Rxb7 Ka4 36. Kd6 a6 37. Ke7 Rc8 38. Kxf7 Rc6 39. Kxg7 Rc4 40. b3+ Ka5 41. bxc4 g4 42. hxg4 dxc4 43. Kf6 c3 44. Kxe6 Ka4 45. Rb6 a5 46. Rc6 Kb3 47. Rc5 a4 48. Ke5 a3 49. Rc7 a2 50. Ra7 c2 51. Rb7+ Kc4 52. Rc7+ Kd3 53. Rc3+ Kxc3 54. g5 c1=Q 55. g6 Qe3+ 56. Kf5 Kxd4 57. g7 Qe5+ 58. Kg6 Qe6+ 59. Kh7 Qe4+ 60. Kh8 Qe5 61. Kh7 Qe4+ 62. Kh8 Qe5 63. Kh7 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "20"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. f4 d5 2. e3 Nf6 3. Nf3 Nc6 4. Nc3 d4 5. exd4 Nxd4 6. Bd3 Ne6 7. f5 Nf4 8. Bb5+ c6 9. Bd3 Nxd3+ 10. cxd3 Qxd3 11. Qe2 Bxf5 12. Qxd3 Bxd3 13. Ne5 Rd8 14. Kf2 Be4 15. Re1 Bg6 16. Ke3 Nd5+ 17. Nxd5 cxd5 18. d4 e6 19. Nxg6 hxg6 20. h3 Ke7 21. Rf1 Rd7 22. Bd2 Kd6 23. Bb4+ Kc6 24. Rfc1+ Kb5 25. Bxf8 Rxf8 26. Rc5+ Kb6 27. Kf4 Rc7 28. Rac1 Rxc5 29. Rxc5 Rd8 30. Rc3 Re8 31. Rc2 Rd8 32. Ke5 g5 33. Rc3 Rh8 34. Rg3 Rg8 35. Rxg5 f6+ 36. Kxe6 fxg5 37. Kxd5 Re8 38. Kd6 Re2 39. g4 Rxb2 40. Ke6 Rxa2 41. Ke5 Rf2 42. d5 Kc5 43. Ke4 Rd2 44. Kf5 Kxd5 45. Kxg5 Ke5 46. Kg6 Rh2 47. Kxg7 Rxh3 48. Kg6 Rh2 49. g5 Rg2 50. Kf7 Rxg5 51. Ke8 Rg7 52. Kf8 Rd7 53. Ke8 Rg7 54. Kf8 Rd7 55. Ke8 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "21"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. c4 Nh6 2. Qa4 g5 3. Nf3 g4 4. Ng5 e5 5. d3 Nc6 6. Nc3 Be7 7. Nce4 Nf5 8. c5 h6 9. Nxf7 Kxf7 10. h3 gxh3 11. gxh3 d5 12. cxd6 Bxd6 13. Qb3+ Ke8 14. Nxd6+ Qxd6 15. e4 Nfd4 16. Qc4 Be6 17. Qc3 Nf3+ 18. Kd1 Ncd4 19. Be3 Ke7 20. Bxd4 Nxd4 21. Bg2 Rhf8 22. Rf1 Rg8 23. Rg1 Bxh3 24. Bxh3 Rxg1+ 25. Bf1 Rxf1+ 26. Qe1 Rxe1+ 27. Kxe1 Nc2+ 28. Ke2 Nxa1 29. a3 Nc2 30. Kd2 Qc5 31. Ke2 Rf8 32. Kd1 Rxf2 33. a4 Qe3 34. d4 Qd2# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "22"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. c4 Nh6 2. Qa4 g5 3. Nf3 g4 4. Ng5 e5 5. d3 Nc6 6. Nc3 Be7 7. Nce4 Nf5 8. c5 h6 9. Nxf7 Kxf7 10. h3 gxh3 11. gxh3 d5 12. cxd6 Bxd6 13. Qb3+ Ke8 14. Nxd6+ Qxd6 15. e4 Nfd4 16. Qc4 Be6 17. Qc3 Nf3+ 18. Kd1 Ncd4 19. Be3 Ke7 20. Bxd4 Nxd4 21. Bg2 Rhf8 22. Ke1 Rae8 23. Qa3 Nc2+ 24. Kd1 Nxa3 25. bxa3 Qxd3+ 26. Ke1 Qc3+ 27. Ke2 Bc4+ 28. Kd1 Rd8# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "23"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. Nh3 a5 2. e4 d6 3. Ng5 Nf6 4. Nc3 Bg4 5. Be2 Bxe2 6. Kxe2 h6 7. Nf3 d5 8. exd5 Nxd5 9. d4 Nc6 10. Bd2 e6 11. Kf1 Bd6 12. Nxd5 exd5 13. Qe2+ Qe7 14. Bc3 Ra7 15. Re1 Qxe2+ 16. Kxe2 Ke7 17. Kd3+ Kf6 18. Ne5 Nb4+ 19. Ke3 Nxc2+ 20. Kf4 Nxe1 21. Rxe1 Ke6 22. Kf3 Bxe5 23. dxe5 Re8 24. Ke3 Raa8 25. Kd4 a4 26. Rd1 Rac8 27. Re1 c5+ 28. Kd3 d4 29. Bd2 Kd5 30. f4 c4+ 31. Kc2 Rcd8 32. Bb4 Re6 33. Ba5 Rde8 34. Bb4 d3+ 35. Kc3 f6 36. Rd1 fxe5 37. fxe5 Rxe5 38. h3 Re2 39. Rd2 Rxd2 40. Kxd2 Re2+ 41. Kc1 Rc2+ 42. Kb1 Rxg2 43. Kc1 Rc2+ 44. Kb1 Rh2 45. Kc1 Rc2+ 46. Kb1 Rh2 47. Kc1 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "24"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. Nh3 a5 2. e4 d6 3. Ng5 Nf6 4. Nc3 Bg4 5. Be2 Bxe2 6. Kxe2 h6 7. Nf3 d5 8. exd5 Nxd5 9. d4 Nc6 10. Bd2 e6 11. Kf1 Bd6 12. Nxd5 exd5 13. Qe2+ Qe7 14. Bc3 Ra7 15. Re1 Kd7 16. Qb5 Qf6 17. Qxd5 Kc8 18. Ne5 Bxe5 19. dxe5 Qf5 20. Kg1 Kb8 21. Qe4 Qe6 22. a3 Re8 23. Qf4 Qg6 24. Re4 Rd8 25. Qg4 Rd1+ 26. Qxd1 Qxe4 27. Qd7 Qh4 28. Qxf7 Qg5 29. Qf8+ Qd8 30. Qxd8+ Nxd8 31. Kf1 Ne6 32. Ke2 c5 33. Ke3 Kc7 34. Ke4 Kc6 35. Re1 c4 36. Rd1 Ra6 37. Rd6+ Kb5 38. a4+ Kxa4 39. Rxa6 bxa6 40. Kd5 Nf4+ 41. Kxc4 Nxg2 42. Bd2 h5 43. Bc1 Ne3+ 44. fxe3 h4 45. b3# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "25"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. e3 b6 2. a3 Bb7 3. Nf3 Nf6 4. Nc3 Nc6 5. d4 d5 6. Bb5 Qd6 7. Ne5 Ne4 8. Nxe4 dxe4 9. Qg4 Qd5 10. c4 h5 11. cxd5 hxg4 12. dxc6 Bc8 13. Be2 Rh4 14. g3 Rh6 15. Bd2 e6 16. Bxg4 Bd6 17. Bc3 Bxe5 18. dxe5 f5 19. Be2 Ke7 20. Kd2 Rh8 21. Bd4 Re8 22. Kc3 Rb8 23. f3 Rd8 24. Rhe1 Re8 25. Rad1 Rd8 26. g4 Re8 27. gxf5 exf5 28. Rg1 Kf7 29. Bc4+ Be6 30. Rg5 Bxc4 31. Kxc4 b5+ 32. Kc3 Rf8 33. fxe4 fxe4 34. Bxa7 Rbd8 35. Rxd8 Rxd8 36. Bd4 Rh8 37. Rg4 Rxh2 38. Kb4 Rh8 39. Kxb5 Rh2 40. Kc5 Ke6 41. Rxe4 Rd2 42. Rg4 Rc2+ 43. Bc3 Kf7 44. Kd5 Rf2 45. e6+ Kf8 46. Rxg7 Rd2+ 47. Ke4 Rd6 48. Rf7+ Ke8 49. Rxc7 Rxe6+ 50. Be5 Re7 51. Rb7 Kf7 52. c7 Rxe5+ 53. Kxe5 Kg7 54. c8=Q+ Kh6 55. Qh8+ Kg5 56. Rg7# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "26"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. e3 b6 2. a3 Bb7 3. Nf3 Nf6 4. Nc3 Nc6 5. d4 d5 6. Bb5 Qd6 7. Ne5 Ne4 8. Nxe4 dxe4 9. Qg4 Qd5 10. c4 h5 11. cxd5 hxg4 12. Nxg4 Kd7 13. dxc6+ Kc8 14. cxb7+ Kxb7 15. Ke2 e6 16. Ne5 f5 17. Bc6+ Kb8 18. Bxa8 Kxa8 19. f3 Bd6 20. fxe4 fxe4 21. Bd2 Rh5 22. Ng4 Kb7 23. Rac1 Rg5 24. h3 e5 25. dxe5 Bxe5 26. Nxe5 Rxe5 27. Bc3 Rg5 28. Kf2 a6 29. Bd4 b5 30. Rhe1 Rf5+ 31. Ke2 Rg5 32. Kf2 Rf5+ 33. Ke2 Rg5 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "27"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. f3 b5 2. e3 g6 3. Bxb5 Nc6 4. Nc3 e5 5. Bxc6 dxc6 6. Nge2 Qg5 7. Ng3 Nf6 8. d4 Nd5 9. e4 Nf4 10. O-O Bd6 11. Bxf4 exf4 12. Qc1 Qh4 13. Nge2 O-O 14. e5 Be7 15. Qxf4 Qh5 16. Ne4 Bf5 17. N2g3 Qh4 18. Qxh4 Bxh4 19. Kf2 Bxg3+ 20. Kxg3 Rfd8 21. Rfd1 Rab8 22. Rab1 Rb4 23. c3 Ra4 24. a3 Bxe4 25. fxe4 Rb8 26. Kf4 Rb3 27. Re1 Kf8 28. Re2 Raxa3 29. bxa3 Rxb1 30. Re3 Ke7 31. Rh3 Ra1 32. c4 Ke6 33. Rxh7 Rxa3 34. d5+ Ke7 35. e6 cxd5 36. cxd5 Ra2 37. Rxf7+ Kd8 38. Kf3 Ra3+ 39. Kf4 g5+ 40. Kf5 Ra2 41. Rf8+ Ke7 42. Rf7+ Kd8 43. Rf8+ Ke7 44. Rf7+ 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "28"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. f3 b5 2. e3 g6 3. Bxb5 Nc6 4. Nc3 e5 5. Bxc6 dxc6 6. Nge2 Qg5 7. Ng3 Nf6 8. d4 Nd5 9. e4 Nf4 10. O-O Bd6 11. Bxf4 exf4 12. Qc1 Qh4 13. Nge2 O-O 14. e5 Be7 15. Qxf4 Qh5 16. Ne4 Bf5 17. N2g3 Qh4 18. Qxh4 Bxh4 19. Kf2 Bxg3+ 20. Kxg3 Rfd8 21. Rfd1 Rab8 22. Rab1 Rb4 23. c3 Ra4 24. a3 g5 25. Kf2 Kg7 26. Ke3 Kg6 27. f4 g4 28. Re1 Be6 29. Nc5 Rc4 30. Nxe6 fxe6 31. Kd3 Ra4 32. Ke4 c5 33. Rbd1 Rc4 34. Kd3 Ra4 35. Ke4 Rc4 36. Kd3 Ra4 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "29"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. h3 c5 2. e4 Qc7 3. Nf3 Nf6 4. Nc3 Nc6 5. d4 cxd4 6. Nxd4 Qd6 7. Nxc6 dxc6 8. Qd2 e5 9. Bc4 Be6 10. Bxe6 Qxe6 11. Qg5 h6 12. Qg3 Qd6 13. Be3 Kd7 14. Rd1 Nd5 15. Qg4+ Qe6 16. exd5 cxd5 17. Rxd5+ Kc7 18. Qxe6 fxe6 19. Nb5+ Kc6 20. Rxe5 Bb4+ 21. Ke2 Rhe8 22. Bxa7 Rad8 23. Ke3 Rd5 24. Nd4+ Kd6 25. Re4 Bc5 26. Bxc5+ Rxc5 27. Rg4 Re7 28. Ke4 Rec7 29. f4 h5 30. Rg6 Re7 31. Re1 Ra5 32. a3 Kd7 33. Rg5 Rxg5 34. fxg5 e5 35. Nf5 Re8 36. Nxg7 Rc8 37. Rd1+ Ke7 38. Nf5+ Ke6 39. Rd6+ Kf7 40. g6+ Kf8 41. Rd2 Re8 42. Rf2 Kg8 43. Re2 Re6 44. g7 Kf7 45. Kd5 Rg6 46. Nd6+ Kxg7 47. Kxe5 Kg8 48. Nxb7 Rb6 49. Nd6 Rxb2 50. Nc4 Rb5+ 51. Ke6 h4 52. Re5 Rb8 53. Rg5+ Kf8 54. Rf5+ Kg7 55. Rf4 Re8+ 56. Kd5 Rd8+ 57. Nd6 Kg6 58. Rxh4 Kg5 59. Rg4+ Kf6 60. Rf4+ Kg6 61. Ke5 Kh7 62. Rf6 Rg8 63. Rf7+ Kg6 64. Rf6+ Kh5 65. Rf2 Ra8 66. Rf3 Rg8 67. Rf2 Ra8 68. Rf3 Rg8 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "30"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. h3 c5 2. e4 Qc7 3. Nf3 Nf6 4. Nc3 Nc6 5. d4 cxd4 6. Nxd4 Qd6 7. Nxc6 dxc6 8. Qd2 e5 9. Bc4 Be6 10. Bxe6 Qxe6 11. Qg5 h6 12. Qg3 Qd6 13. Be3 Kd7 14. Rd1 Nd5 15. Qg4+ Qe6 16. exd5 cxd5 17. Rxd5+ Kc7 18. Qxe6 fxe6 19. Nb5+ Kc6 20. Rxe5 Re8 21. Bxa7 Rg8 22. Ke2 Rh8 23. Ke3 Bb4 24. Nd4+ Kc7 25. Rxe6 Bd6 26. Rxe8 Rxe8+ 27. Kd3 Bf8 28. Rd1 Kd6 29. Nf5+ Kd5 30. Be3 Ke5 31. g4 g5 32. Bd4+ Kd5 33. Ne3+ Kd6 34. Bc3 Ke6 35. Kd4 Rd8+ 36. Ke4 Rxd1 37. Nxd1 b5 38. Ne3 b4 39. Bd4 Be7 40. Bg7 Bc5 41. Bxh6 Kf6 42. b3 Be7 43. Nd5+ Kg6 44. Nxe7+ Kxh6 45. Nd5 Kg6 46. Ke5 Kf7 47. Kf5 Kg7 48. Kxg5 Kg8 49. Kf6 Kf8 50. g5 Ke8 51. Ke6 Kf8 52. g6 Kg7 53. Kf5 Kf8 54. Kf6 Kg8 55. g7 Kh7 56. Kf7 Kh6 57. g8=Q Kh5 58. Nxb4 Kh6 59. Qg6# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "31"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. Nc3 b6 2. g4 g5 3. d4 d5 4. Bxg5 h6 5. Bh4 Bxg4 6. h3 Be6 7. Nf3 Nd7 8. Ne5 Bg7 9. Nc6 Qc8 10. Rg1 Bf6 11. Bg3 Qb7 12. Ne5 Bxe5 13. dxe5 Nc5 14. Bg2 O-O-O 15. b4 Na6 16. Qd4 Kb8 17. Ne4 Nxb4 18. Qxb4 dxe4 19. Qxe4 Qxe4 20. Bxe4 Bxh3 21. Bf3 Be6 22. e4 Re8 23. Ke2 Rd8 24. Ke3 Kc8 25. Rge1 Rh7 26. Bf4 Rh8 27. Bg3 Rh7 28. Bf4 Rh8 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "32"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. Nc3 b6 2. g4 g5 3. d4 d5 4. Bxg5 h6 5. Bh4 Bxg4 6. h3 Be6 7. Nf3 Nd7 8. Ne5 Bg7 9. Nc6 Qc8 10. Rg1 Bf6 11. Bg3 Qb7 12. Ne5 Bxe5 13. dxe5 Nc5 14. Bg2 O-O-O 15. Nb5 a6 16. Nd4 Bd7 17. e3 Kb8 18. Qf3 Be6 19. Nxe6 fxe6 20. O-O-O b5 21. b4 Nd7 22. Kb1 Qc6 23. Qf7 h5 24. Qg7 Rh6 25. Bf4 Nxe5 26. Bxh6 Nxh6 27. Qxe5 Nf5 28. e4 Nd6 29. Qxe6 dxe4 30. Qxe7 Re8 31. Qf6 Rg8 32. Bxe4 Rxg1 33. Qd8+ Ka7 34. Bxc6 Rxd1+ 35. Kb2 Nc4+ 36. Kc3 Rxd8 37. Be4 Kb6 38. Bd3 Ne5 39. Be2 h4 40. f4 Nc6 41. f5 Ne5 42. Bd3 Kc6 43. Be4+ Kb6 44. Bg2 Rg8 45. Bf1 Kc6 46. Kd4 Kd6 47. Ke4 Nc6 48. a3 Re8+ 49. Kf4 Nd4 50. Bd3 Kd5 51. c3 Ne2+ 52. Bxe2 Rxe2 53. Kg4 Ra2 54. a4 bxa4 55. Kxh4 Rc2 56. f6 Rxc3 57. Kg5 Rxh3 58. f7 Rf3 59. Kg6 Rf4 60. Kg7 Rg4+ 61. Kf6 Rf4+ 62. Ke7 Re4+ 63. Kd7 Rf4 64. Kxc7 Rxf7+ 65. Kb6 Rf6+ 66. Ka5 a3 67. b5 a2 68. bxa6 Kc4 69. a7 a1=Q# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "33"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. Na3 c6 2. d4 e6 3. Nc4 d5 4. Ne5 Qa5+ 5. Bd2 Qb5 6. Ngf3 Qxb2 7. Nd3 Qb6 8. Rb1 Qa6 9. Ra1 Nd7 10. Nfe5 Nxe5 11. dxe5 Qb6 12. Rb1 Qa6 13. Ra1 Qb6 14. Rb1 Qa6 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "34"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. Na3 c6 2. d4 e6 3. Nc4 d5 4. Ne5 Qa5+ 5. Bd2 Qb5 6. Ngf3 Qxb2 7. Nd3 Qb6 8. Rb1 Qa6 9. Ra1 Nd7 10. Nfe5 Nxe5 11. dxe5 Qb6 12. Rb1 Qa6 13. Ra1 Ne7 14. e3 Qc4 15. Bb4 Nf5 16. Bd2 Bc5 17. Nxc5 Qxc5 18. Bd3 Kf8 19. Qg4 g6 20. Bb4 Qe7 21. Bxe7+ Nxe7 22. Qg5 Nf5 23. Qf6 Kg8 24. O-O Bd7 25. Rfb1 Rb8 26. e4 Nd4 27. Qe7 Bc8 28. Qc7 Ra8 29. Rb4 c5 30. Qxc5 Nc6 31. Rb5 Nxe5 32. exd5 Nxd3 33. cxd3 a6 34. Rb6 exd5 35. Qxd5 Kg7 36. Qf3 Bf5 37. g4 Bd7 38. Qf6+ Kg8 39. Rxb7 Be6 40. d4 Bc4 41. Rd7 Be6 42. Re7 Bd5 43. g5 Be6 44. Rc7 h6 45. gxh6 Rxh6 46. h4 Rh8 47. Re7 Bd5 48. Rd7 Rh5 49. Kh2 Rf5 50. Qxf5 gxf5 51. Rg1+ Kf8 52. Rxd5 Ke7 53. Rxf5 Ke6 54. Re5+ Kd6 55. Rg7 Rh8 56. Kg3 f6 57. Ree7 Kd5 58. Rg4 Rd8 59. Kf3 Rd6 60. Rf7 Ke6 61. Rfg7 f5 62. Rf4 Kf6 63. Rc7 Ke6 64. Ke3 Rd8 65. Rc6+ Kd5 66. Rc5+ Kd6 67. Re5 Rh8 68. Rexf5 Re8+ 69. Kd3 Re7 70. Rf7 Rxf7 71. Rxf7 Kc6 72. Ra7 Kb6 73. Ra8 Kb7 74. Rh8 Kc6 75. Ra8 Kb7 76. Rh8 Kc6 77. Ra8 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "35"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. Na3 c5 2. d3 f5 3. Nc4 d5 4. Ne5 Qa5+ 5. Bd2 Qb6 6. Bc3 d4 7. Nc4 Qe6 8. Ba5 Nf6 9. Nf3 Ng4 10. Bc7 Nc6 11. Bf4 b5 12. Na3 Ba6 13. Qd2 Nb4 14. Nxd4 Nxd3+ 15. Qxd3 cxd4 16. Qxd4 Kf7 17. e3 Qc6 18. Qb4 e5 19. Qb3+ Qe6 20. Qxe6+ Kxe6 21. Bg3 Rb8 22. Kd2 Bb4+ 23. Ke2 Rhd8 24. Rg1 Rd2+ 25. Kf3 Bb7+ 26. e4 Bxe4# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "36"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. Na3 c5 2. d3 f5 3. Nc4 d5 4. Ne5 Qa5+ 5. Bd2 Qb6 6. Bc3 d4 7. Nc4 Qe6 8. Ba5 Nf6 9. Nf3 Ng4 10. Bc7 Nc6 11. Bf4 b5 12. Na3 Ba6 13. Qd2 Nb4 14. Nxd4 Nxd3+ 15. Qxd3 cxd4 16. Qxd4 Kf7 17. e3 Qc6 18. Qb4 e5 19. Qb3+ Qe6 20. Qxe6+ Kxe6 21. Bg3 Rb8 22. Kd2 Bb4+ 23. Ke2 Rhd8 24. Rg1 Rd2+ 25. Kf3 Bb7+ 26. e4 Bxe4# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "37"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. f3 a5 2. b4 e5 3. bxa5 Rxa5 4. Nc3 Qh4+ 5. g3 Qd4 6. e3 Qd6 7. d4 Nf6 8. dxe5 Qxe5 9. Qd4 Nc6 10. Qxe5+ Nxe5 11. f4 Bb4 12. Ne2 Bxc3+ 13. Nxc3 Nc6 14. Ke2 d5 15. Kd2 Ke7 16. Kd3 Bf5+ 17. Kd2 Ke6 18. Bd3 Ne4+ 19. Nxe4 dxe4 20. Bc4+ Kf6 21. Bb2+ Kg6 22. Bc3 Rd8+ 23. Bd4 b5 24. Bb3 Nxd4 25. exd4 Rxd4+ 26. Ke3 Rd7 27. g4 Bxg4 28. Kxe4 Bf5+ 29. Ke3 Kf6 30. Rhe1 Rd8 31. Rad1 Raa8 32. Rxd8 Rxd8 33. Rh1 Bg6 34. Rg1 h6 35. Rh1 Kf5 36. Rf1 b4 37. Bc4 Rd6 38. Bd3+ Kf6 39. f5 Bh7 40. Ke4 Rd8 41. Rf4 Rb8 42. Rf3 Ra8 43. Bc4 Re8+ 44. Kd5 Bxf5 45. Bd3 Re5+ 46. Kc4 c5 47. Rxf5+ Rxf5 48. Bxf5 Kxf5 49. Kd5 Kg4 50. Kxc5 Kh3 51. Kxb4 Kxh2 52. Kc5 Kg3 53. Kd5 Kf4 54. Kd4 Kf5 55. Kd5 Kf4 56. Kd4 Kf5 57. Kd5 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "38"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. f3 a5 2. b4 e5 3. bxa5 Rxa5 4. Nc3 Qh4+ 5. g3 Qd4 6. e3 Qd6 7. d4 Nf6 8. dxe5 Qxe5 9. Qd4 Nc6 10. Qxe5+ Nxe5 11. f4 Bb4 12. Ne2 Bxc3+ 13. Nxc3 Nc6 14. Ke2 d5 15. Kd2 Ke7 16. Bb2 Bf5 17. Bd3 Ke6 18. Bxf5+ Kxf5 19. a3 d4 20. exd4 Nxd4 21. Kd3 Rd8 22. h3 Nb3+ 23. Kc4 Nxa1 24. Rxa1 Rd2 25. Kb4 Ra8 26. Kb3 Rg2 27. Nb5 Rxg3+ 28. Kc4 Ra4+ 29. Kc5 Ne4+ 30. Kd5 c6# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "39"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. c3 f5 2. Qa4 h5 3. Qb5 e6 4. Nf3 Nc6 5. d4 Nf6 6. Nbd2 d6 7. e3 a6 8. Qb3 d5 9. c4 Bb4 10. a3 Bxd2+ 11. Bxd2 Ne4 12. Bb4 Nxb4 13. Qxb4 a5 14. Qb5+ c6 15. Qb3 O-O 16. Ne5 Qh4 17. Qc2 Re8 18. g3 Qg5 19. O-O-O Ra6 20. cxd5 cxd5 21. Bxa6 bxa6 22. Qc7 Qe7 23. Qxa5 Nxf2 24. Ng6 Qg5 25. Nf4 Nxd1 26. Rxd1 Kh8 27. Qc7 h4 28. gxh4 Qf6 29. Rg1 Kg8 30. Rg6 Qe7 31. Qc6 Qd7 32. Qb6 e5 33. dxe5 Rxe5 34. Qc5 Bb7 35. Kb1 Qc8 36. Qd6 Rxe3 37. Nxd5 Re1+ 38. Ka2 Qc4+ 39. b3 Qe2# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "40"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. c3 f5 2. Qa4 h5 3. Qb5 e6 4. Nf3 Nc6 5. d4 Nf6 6. Nbd2 d6 7. e3 a6 8. Qb3 d5 9. c4 Bb4 10. a3 Bxd2+ 11. Bxd2 Ne4 12. Bb4 Nxb4 13. Qxb4 a5 14. Qb5+ c6 15. Qb3 O-O 16. Ne5 Qh4 17. Qc2 Re8 18. g3 Qg5 19. Qa4 Ra6 20. cxd5 b5 21. Qb3 exd5 22. Rc1 Qf6 23. f4 h4 24. gxh4 Qxh4+ 25. Ke2 Qf2+ 26. Kd1 Qd2# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "41"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. b3 b5 2. h3 e6 3. Nc3 b4 4. Ne4 Nf6 5. d3 d5 6. Ng5 h6 7. N5f3 Nc6 8. e3 Bd6 9. Ne2 O-O 10. Ned4 Nxd4 11. exd4 Bb7 12. Qd2 c5 13. dxc5 Bxc5 14. d4 Ne4 15. Qf4 g5 16. Qe5 Bd6 17. Bxg5 hxg5 18. Qxe4 dxe4 19. Ng1 Rc8 20. Bc4 Qc7 21. Ne2 Qc6 22. Rd1 Kg7 23. O-O e3 24. f3 Kg8 25. Bd3 Rfe8 26. Be4 Qb5 27. Bd3 Qd5 28. Be4 Qb5 29. Bd3 Qd5 30. Be4 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "42"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. b3 b5 2. h3 e6 3. Nf3 b4 4. e4 Nf6 5. Bd3 Nc6 6. O-O Bc5 7. Bb2 d5 8. exd5 exd5 9. Ng5 Nd4 10. Re1+ Kf8 11. Bxd4 Bxd4 12. c3 bxc3 13. dxc3 Bb6 14. Nd2 Qd6 15. Bb5 h6 16. Ngf3 a6 17. Bd3 Qd7 18. Qe2 Kg8 19. Kh2 Qc6 20. c4 Qc5 21. cxd5 Qxd5 22. Qe8+ Nxe8 23. Rxe8# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "43"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. g3 f6 2. Na3 Kf7 3. e4 Nc6 4. Qh5+ g6 5. Bc4+ e6 6. Qg4 Nh6 7. Qf4 d5 8. exd5 exd5 9. Bd3 Qe7+ 10. Ne2 Kg8 11. Nb5 Ne5 12. Qe3 Nhg4 13. Qf4 Bh6 14. Qd4 Nf3+ 15. Kf1 Nxd4 16. Nbxd4 Bg7 17. h3 Ne5 18. Kg1 Nxd3 19. cxd3 c5 20. b3 cxd4 21. Nxd4 Qd7 22. Ba3 Bh6 23. Rd1 Bg7 24. Bc5 b6 25. Bb4 a5 26. Bc3 Ba6 27. Re1 Bxd3 28. Re3 Be4 29. Rh2 Re8 30. d3 Bf5 31. Rxe8+ Qxe8 32. Nxf5 gxf5 33. d4 Qe2 34. Kg2 Qxa2 35. Be1 Qxb3 36. Bd2 Qd1 37. Be3 b5 38. Rh1 Qe2 39. Ra1 a4 40. Rh1 a3 41. Rg1 a2 42. Rh1 Qb2 43. Bc1 Qb1 44. Bf4 Qb2 45. Bc1 Qb1 46. Bf4 Qb2 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "44"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "0-1"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. g3 f6 2. Na3 Kf7 3. e4 Nc6 4. Qh5+ g6 5. Bc4+ e6 6. Qg4 Nh6 7. Qf4 d5 8. exd5 exd5 9. Bd3 Qe7+ 10. Ne2 Kg8 11. Nb5 Ne5 12. Qe3 Nhg4 13. Qf4 Bh6 14. Qd4 Nf3+ 15. Kf1 Nxd4 16. Nbxd4 Bg7 17. h3 Ne5 18. Kg1 Nxd3 19. cxd3 c5 20. b3 cxd4 21. Nxd4 Qd7 22. Ba3 Bh6 23. Rd1 Bg7 24. Bc5 b6 25. Bb4 a5 26. Bc3 Ba6 27. Re1 Bxd3 28. Ne6 Re8 29. Re3 Rxe6 30. Rxd3 Re1+ 31. Kh2 Rxh1+ 32. Kxh1 Qxh3+ 33. Kg1 Qf5 34. Rd4 Qb1+ 35. Kg2 Qf5 36. Ra4 Qh5 37. d4 Qe2 38. Kg1 Kf7 39. Ra3 Ra8 40. Ra4 Qf3 41. Be1 Kg8 42. Kf1 Re8 43. Kg1 Rxe1+ 44. Kh2 Qh1# 0-1
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "45"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. a4 d6 2. g4 Kd7 3. Nc3 Nf6 4. g5 Ng4 5. e4 Ne5 6. d4 Nec6 7. Nf3 e5 8. dxe5 Ke8 9. Bf4 Nxe5 10. Bxe5 dxe5 11. Qxd8+ Kxd8 12. Nxe5 Be6 13. Ke2 Nd7 14. Nxd7 Kxd7 15. Rd1+ Kc6 16. Kf3 Bd6 17. Bd3 Kc5 18. Ke3 Rhe8 19. a5 Rad8 20. Bb5 Rh8 21. Bd3 Rhe8 22. Bb5 Rh8 23. Bd3 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "46"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. a4 d6 2. g4 Kd7 3. Nf3 Nf6 4. g5 Ng4 5. h3 Ne5 6. Nc3 Nbc6 7. e4 e6 8. Nxe5+ dxe5 9. Qg4 Bc5 10. Nd5 Ke8 11. Ne3 Bxe3 12. dxe3 h6 13. gxh6 gxh6 14. Qg7 Rf8 15. Qxh6 f5 16. Qg6+ Rf7 17. Bc4 fxe4 18. Qxe4 Qf6 19. Rf1 Rd7 20. Bd2 Kf8 21. Bb5 Rd6 22. Bxc6 Rxc6 23. Bc3 Rc5 24. f4 Qh4+ 25. Rf2 exf4 26. Bb4 Qh5 27. Bxc5+ Qxc5 28. Qxf4+ Kg8 29. Rg2+ Kh7 30. Qh4+ Qh5 31. Qxh5# 1-0
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "47"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. Nc3 h6 2. Nb1 Nf6 3. Nf3 Nc6 4. Nc3 d5 5. d4 Bf5 6. Bf4 Nb4 7. Rc1 Ne4 8. Nxe4 dxe4 9. Qd2 Nc6 10. Ne5 Nxd4 11. e3 Nc6 12. Qxd8+ Nxd8 13. Bb5+ c6 14. Ba4 Ne6 15. Nxc6 Nxf4 16. Ne5+ Kd8 17. Nxf7+ Kc7 18. Nxh8 Nxg2+ 19. Kd2 Rd8+ 20. Kc3 e5 21. Nf7 Rd5 22. Bb3 Rc5+ 23. Kd2 Kc6 24. Nd8+ Kd7 25. Nf7 Kc6 26. Nd8+ Kd7 27. Nf7 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "48"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. Nc3 h6 2. Nb1 Nf6 3. Nf3 Nc6 4. Nc3 d5 5. d4 Bf5 6. Bf4 Nb4 7. Rc1 Ne4 8. Nxe4 dxe4 9. Qd2 Nc6 10. Ne5 Nxd4 11. e3 Nc6 12. Qxd8+ Nxd8 13. Bb5+ c6 14. Ba4 Ne6 15. Nxc6 Nxf4 16. Ne5+ Kd8 17. Nxf7+ Kc7 18. Nxh8 Nxg2+ 19. Kf1 Bh3 20. Ke2 Bg4+ 21. Kf1 Nh4 22. Bb3 Bf3 23. Rg1 Nf5 24. Nf7 Kc6 25. Rg6+ Nd6 26. Re1 Kc5 27. Ne5 Re8 28. Nxf3 exf3 29. Rg3 e5 30. Rxf3 e4 31. Rg3 Nf5 32. Rg2 Bd6 33. Ke2 Be5 34. Rb1 Bf6 35. Rg6 Kd6 36. Re1 Rd8 37. Rg4 Ke5 38. f3 exf3+ 39. Kxf3 Nh4+ 40. Kg3 Nf5+ 41. Kf3 Nh4+ 42. Kg3 Nf5+ 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "49"]
+[White "depthq"]
+[Black "kingsafety_v2"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[TimeControl "30+0"]
+
+1. Nc3 c5 2. a4 b6 3. d4 Nf6 4. dxc5 bxc5 5. e4 Bb7 6. e5 Ne4 7. Nxe4 Bxe4 8. Nf3 Qa5+ 9. Qd2 Qc7 10. Qc3 d5 11. exd6 Qxd6 12. Bd3 Bxd3 13. Qxd3 Nc6 14. Ke2 Nd4+ 15. Nxd4 cxd4 16. Qb5+ Qd7 17. Kf3 e6 18. Bf4 Be7 19. Rhe1 Bf6 20. Rad1 Rd8 21. Bc7 a6 22. Qxd7+ Rxd7 23. Bf4 Ke7 24. Ke4 Rc8 25. Re2 Rc5 26. Red2 e5 27. Be3 Rc8 28. b3 Ke6 29. h3 Re8 30. c3 dxe3 31. Rxd7 Be7 32. Ra7 f5+ 33. Kf3 e4+ 34. Kf4 g5+ 35. Kg3 Bd6+ 36. Rxd6+ Kxd6 37. Rxa6+ Ke5 38. Ra5+ Ke6 39. fxe3 Rb8 40. b4 Rc8 41. Ra6+ Ke5 42. Ra5+ Ke6 43. Ra6+ Ke5 44. Ra5+ 1/2-1/2
+
+[Event "depthq vs kingsafety_v2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "50"]
+[White "kingsafety_v2"]
+[Black "depthq"]
+[Result "1-0"]
+[Termination "checkmate"]
+[TimeControl "30+0"]
+
+1. Nc3 c5 2. a4 b6 3. d4 Nf6 4. Nf3 d5 5. dxc5 bxc5 6. Ne5 Nbd7 7. Nf3 e6 8. Qd3 c4 9. Qd4 Bc5 10. Qf4 O-O 11. e3 Bb4 12. Bd2 h6 13. Qg3 Ne4 14. Nxe4 dxe4 15. Bxb4 exf3 16. Qxf3 Nb6 17. Rd1 Qf6 18. Qxf6 gxf6 19. a5 Ba6 20. Bxf8 Kxf8 21. axb6 axb6 22. Rd4 Bb5 23. Kd2 e5 24. Re4 Rd8+ 25. Kc3 Rd1 26. Rh4 Ke7 27. Rxh6 Ra1 28. Rh4 Kd6 29. Rg4 Kc5 30. Rg7 Ra7 31. b3 cxb3 32. Bxb5 Kxb5 33. cxb3 Rc7+ 34. Kd3 Kb4 35. Ke4 Kxb3 36. Rb1+ Kc2 37. Rxb6 Rc4+ 38. Kd5 Rh4 39. h3 Kd3 40. Rxf7 Rh6 41. Rfxf6 Rxf6 42. Rxf6 e4 43. Rf7 Kc3 44. Kxe4 Kd2 45. Kd4 Ke2 46. e4 Kf1 47. g4 Kg2 48. h4 Kh3 49. Rg7 Kxh4 50. e5 Kh3 51. e6 Kg2 52. e7 Kxf2 53. e8=Q Kg2 54. Qe4+ Kg1 55. Qf3 Kh2 56. Rh7+ Kg1 57. Rh1# 1-0
+
