@@ -13,7 +13,7 @@ ENGINES = {
     "King Safety": "kingsafety_engine.bat",
     "King Safety V2": "kingsafetyV2_engine.bat",
     "King Safety DepthQ": "depthq_engine.bat",
-    "King Safety DepthQ V2": "kingsafetyV3_engine.bat"
+    "King Safety NN": "kingsafety_nn_engine.bat"
 }
 
 data = json.loads(CFG.read_text(encoding="utf-8"))
@@ -25,4 +25,4 @@ for engine in data if isinstance(data, list) else [data]:
         engine["path"] = str(ROOT / rel)
 
 CFG.write_text(json.dumps(data, indent=4), encoding="utf-8")
-print("Updated", CFG)
+print("Updated", CFG)

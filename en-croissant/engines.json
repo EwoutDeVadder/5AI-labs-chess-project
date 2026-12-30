@@ -76,9 +76,9 @@
     {
         "type": "local",
         "id": "87ed3c7d-2ca7-4ad5-bc4e-ebe2fd208635",
-        "name": "King Safety DepthQ V2",
+        "name": "King Safety NN",
         "version": "",
-        "path": "C:\\Users\\willi\\Desktop\\ArtificieleIntelligentie\\5AI-labs-chess-project\\en-croissant\\executables\\kingsafetyV3_engine.bat",
+        "path": "C:\\Users\\willi\\Desktop\\ArtificieleIntelligentie\\5AI-labs-chess-project\\en-croissant\\executables\\kingsafety_nn_engine.bat",
         "image": "",
         "loaded": true,
         "go": {
@@ -182,4 +182,4 @@
             }
         ]
     }
-]
+]

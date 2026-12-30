@@ -1,5 +1,6 @@
 """
-Match: King Safety DepthQ V2 WITH the endgame help against the same agent WITHOUT it.
+Match: King Safety NN WITH the endgame help against the same agent WITHOUT it.
+Everything else is exactly the same (search, neural network, time per move).
 
 Every pair of games starts with a few random moves and is played twice, once with each colour.
 All games are saved in data/match_endgame.pgn.
@@ -16,24 +17,24 @@ import chess
 import chess.pgn
 from chess import Board
 
-from fiveaichess.agents.final_agent.depthQV3Agent import DepthQV3Agent
+from fiveaichess.agents.final_agent.kingsafety_nn_agent import KingSafetyNNAgent
 from fiveaichess.agents.kingsafety.kingsafetyV2_agent import KingsafetyAgent, hanging_piece_value
 from fiveaichess.utilities.kingsafety_utility import KingSafetyUtility
 
 PGN_FILE = Path(__file__).resolve().parent.parent / "data" / "match_endgame.pgn"
 
 
-class DepthQV2NoEndgame(DepthQV3Agent):
-    """DepthQ V2 without the endgame help: the way it was before."""
+class KingSafetyNNNoEndgame(KingSafetyNNAgent):
+    """King Safety NN without the endgame help: the way it was before."""
 
-    name = "King Safety DepthQ V2 (no endgame)"
+    name = "King Safety NN (no endgame)"
 
     def minimax(self, board: Board, depth: int, alpha: int, beta: int) -> int:
-        # skip the repetition check of DepthQV3Agent: use the minimax of King Safety V2 directly
+        # skip the repetition check of KingSafetyNNAgent: use the minimax of King Safety V2 directly
         return KingsafetyAgent.minimax(self, board, depth, alpha, beta)
 
     def leaf_value(self, board: Board) -> int:
-        # the leaf value of DepthQV3Agent, without mop_up_value
+        # the leaf value of KingSafetyNNAgent, without mop_up_value
         value = self.evaluator.score_white(board)
         if self.use_hanging_check:
             gain = hanging_piece_value(board)
@@ -62,8 +63,8 @@ def main():
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
 
-    with_eg = DepthQV3Agent(KingSafetyUtility(), 10.0)
-    without_eg = DepthQV2NoEndgame(KingSafetyUtility(), 10.0)
+    with_eg = KingSafetyNNAgent(KingSafetyUtility(), 10.0)
+    without_eg = KingSafetyNNNoEndgame(KingSafetyUtility(), 10.0)
     names = {id(with_eg): "V2 with endgame", id(without_eg): "V2 without endgame"}
     rng = random.Random(args.seed)
 

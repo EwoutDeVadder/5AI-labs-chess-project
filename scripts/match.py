@@ -4,9 +4,10 @@ Match between two versions of our agent, to show that each version is better tha
     python scripts/match.py --a kingsafety --b minimax                           # match 1
     python scripts/match.py --a kingsafety_v2 --b kingsafety                     # match 2
     python scripts/match.py --a depthq --b kingsafety_v2 --games 50 --clock 180 --increment 1  # match 3
-    python scripts/match.py --a depthq_v2 --b depthq --games 50                  # match 4
-    python scripts/match.py --a depthq_v2 --b depthq_v2_noq --games 50 --clock 180 --increment 1  # match 6
+    python scripts/match.py --a kingsafety_nn --b kingsafety_v2 --games 50 --clock 180 --increment 1  # match 4
+    python scripts/match.py --a kingsafety_nn_depthq --b kingsafety_nn --games 50 --clock 180 --increment 1  # match 6
 (match 5, with and without the endgame rules, is scripts/match_endgame.py)
+The old names still work: depthq_v2 = kingsafety_nn_depthq, depthq_v2_noq = kingsafety_nn.
 
 Every pair of games starts from the same random opening (4 moves) and is played twice,
 once with each colour. With the same --seed, every match uses the same openings.
@@ -49,27 +50,19 @@ def make_agent(name: str):
     if name == "depthq":
         from fiveaichess.agents.depth_q.depthQ_agent import DepthQAgent
         return DepthQAgent(KingSafetyUtility(), 10.0)                  # + Q-learner for the depth
-    if name == "depthq_v2":
+    if name == "kingsafety_nn":
+        from fiveaichess.agents.final_agent.kingsafety_nn_agent import KingSafetyNNAgent
+        return KingSafetyNNAgent(KingSafetyUtility(), 10.0)            # final agent: V2 + network + endgame rules
+    if name == "kingsafety_nn_depthq":
         from fiveaichess.agents.final_agent.depthQV3Agent import DepthQV3Agent
-        return DepthQV3Agent(KingSafetyUtility(), 10.0)                # + neural network + endgame rules
-    if name == "depthq_v2_noq":
-        return make_depthq_v2_without_q()                              # final agent with the time rule of V2
+        return DepthQV3Agent(KingSafetyUtility(), 10.0)                # experiment: final agent + Q-learner
+    if name in OLD_NAMES:
+        return make_agent(OLD_NAMES[name])
     raise ValueError(f"unknown agent: {name}")
 
 
-def make_depthq_v2_without_q():
-    """The final agent, but the depth is chosen by the time rule of King Safety V2 instead of the Q-learner:
-    keep searching deeper until half of the time budget is used."""
-    from fiveaichess.agents.final_agent.depthQV3Agent import DepthQV3Agent
-
-    class DepthQV2WithoutQ(DepthQV3Agent):
-        name = "King Safety DepthQ V2 (no Q-learner)"
-        calculate_move = KingsafetyV2Agent.calculate_move
-
-    return DepthQV2WithoutQ(KingSafetyUtility(), 10.0)
-
-
-AGENTS = ["minimax", "kingsafety", "kingsafety_v2", "depthq", "depthq_v2", "depthq_v2_noq"]
+OLD_NAMES = {"depthq_v2": "kingsafety_nn_depthq", "depthq_v2_noq": "kingsafety_nn"}   # names used before
+AGENTS = ["minimax", "kingsafety", "kingsafety_v2", "depthq", "kingsafety_nn", "kingsafety_nn_depthq"]
 
 
 def random_opening(rng: random.Random, moves: int = 4) -> chess.Board:
@@ -108,8 +101,8 @@ def play(white, black, board: chess.Board, movetime: int, clock: float | None, i
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--a", choices=AGENTS, required=True, help="the newer version")
-    parser.add_argument("--b", choices=AGENTS, required=True, help="the older version")
+    parser.add_argument("--a", choices=AGENTS + list(OLD_NAMES), required=True, help="the newer version")
+    parser.add_argument("--b", choices=AGENTS + list(OLD_NAMES), required=True, help="the older version")
     parser.add_argument("--games", type=int, default=30)
     parser.add_argument("--movetime", type=int, default=2000, help="milliseconds per move")
     parser.add_argument("--clock", type=float, default=None,
